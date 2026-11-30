@@ -62,7 +62,11 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
     
         <div class="sidebar-item" id="tab-AI" onclick="filterTag('AI', this); closeSidebar();">
           <span style="width:8px;height:8px;border-radius:50%;background:#FFD166;flex-shrink:0;display:inline-block;"></span> ai
-          <span style="margin-left:auto;background:#FFD166;color:#5C3A00;font-size:10px;padding:1px 7px;border-radius:10px;font-weight:500;">10</span>
+          <span style="margin-left:auto;background:#FFD166;color:#5C3A00;font-size:10px;padding:1px 7px;border-radius:10px;font-weight:500;">9</span>
+        </div>
+        <div class="sidebar-item" id="tab-Digital" onclick="filterTag('Digital', this); closeSidebar();">
+          <span style="width:8px;height:8px;border-radius:50%;background:#C68642;flex-shrink:0;display:inline-block;"></span> digital
+          <span style="margin-left:auto;background:#C68642;color:#ffffff;font-size:10px;padding:1px 7px;border-radius:10px;font-weight:500;">1</span>
         </div>
         <div class="sidebar-item" id="tab-Fintech" onclick="filterTag('Fintech', this); closeSidebar();">
           <span style="width:8px;height:8px;border-radius:50%;background:#FFBFA0;flex-shrink:0;display:inline-block;"></span> fintech
@@ -79,8 +83,12 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           <p style="font-size:10px;color:#FFD9BC;margin:2px 0 0;">전체</p>
         </div>
         <div class="stat-card" style="background:rgba(255,255,255,0.15);border:0.5px solid rgba(255,255,255,0.25);" onclick="filterTag('AI', document.getElementById('tab-AI')); closeSidebar();">
-          <p style="font-size:18px;font-weight:500;margin:0;color:#FFD166;">10</p>
+          <p style="font-size:18px;font-weight:500;margin:0;color:#FFD166;">9</p>
           <p style="font-size:10px;color:#FFD9BC;margin:2px 0 0;">AI</p>
+        </div>
+        <div class="stat-card" style="background:rgba(255,255,255,0.15);border:0.5px solid rgba(255,255,255,0.25);" onclick="filterTag('Digital', document.getElementById('tab-Digital')); closeSidebar();">
+          <p style="font-size:18px;font-weight:500;margin:0;color:#C68642;">1</p>
+          <p style="font-size:10px;color:#FFD9BC;margin:2px 0 0;">Digital</p>
         </div>
         <div class="stat-card" style="background:rgba(255,255,255,0.15);border:0.5px solid rgba(255,255,255,0.25);" onclick="filterTag('Fintech', document.getElementById('tab-Fintech')); closeSidebar();">
           <p style="font-size:18px;font-weight:500;margin:0;color:#FFBFA0;">20</p>
@@ -92,9 +100,14 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
       
         <div style="display:flex;justify-content:space-between;margin-bottom:3px;">
           <span style="font-size:11px;color:#FFD9BC;">AI</span>
-          <span style="font-size:11px;color:#fff;font-weight:500;">33%</span>
+          <span style="font-size:11px;color:#fff;font-weight:500;">30%</span>
         </div>
-        <div class="stat-bar-bg"><div class="stat-bar" style="width:33%;background:#FFD166;"></div></div>
+        <div class="stat-bar-bg"><div class="stat-bar" style="width:30%;background:#FFD166;"></div></div>
+        <div style="display:flex;justify-content:space-between;margin-bottom:3px;">
+          <span style="font-size:11px;color:#FFD9BC;">Digital</span>
+          <span style="font-size:11px;color:#fff;font-weight:500;">3%</span>
+        </div>
+        <div class="stat-bar-bg"><div class="stat-bar" style="width:3%;background:#C68642;"></div></div>
         <div style="display:flex;justify-content:space-between;margin-bottom:3px;">
           <span style="font-size:11px;color:#FFD9BC;">Fintech</span>
           <span style="font-size:11px;color:#fff;font-weight:500;">67%</span>
@@ -127,13 +140,13 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:00</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 10</span>
+              <span style="font-size:11px;color:#888;">⭐ 14</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE43Y252Qm1mUERqeVV1WldfdGs2dmxEN1lfMDU4QjI0U3p3aFRjaG5kS3RpVFlLMkl5Z3NfeFJ6ZE1vWUpSSEZ5Rzk5ajNpbVgxd1hVc0IteGwzZ3pxMkNTdXFfY2UyX1dBYmww?oc=5" target="_blank" style="color:inherit;text-decoration:none;">손바닥 결제부터 AI 자산관리까지…핀테크 신기술 향연 - 비즈워치</a>
+              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE05Q3Biekh6NEgzY180UldaaVk4OFY0MWV6WGZTRGQ4NW5oellYVW12QmFDY1ozV2pKM2wtMlpZUUUxeW9lZllZZlFYRWs4SW9Qd180TkQ5VzI2NzhwTFloa2hmTGNVNkRHZlRV0gFvQVVfeXFMT0hSeThFUTIzRHdCX1NsZ1FhZmZtaXNhT1N3QktxU0ViRFhOUEVkY2tnMVF4bjNCVVZuc0tzYWZrQWRjbHBqMi0yOC1Xa1lRbTB6UWpjbkxjQVFHeHF5THk5SnR2SWNiaGNwTWFPb0JF?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[현장] 관상 보는 금융, 잔소리하는 AI…핀테크위크 가보니 - 투데이신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">25일 오전 서울 양재 aT센터에서 개최한 제8회 코리아 핀테크 위크 2026 개막식에서 네이버페이가 최신 핀테크 기술과 서비스를 선보이고 있다./사진=이명근 기자 qwe123@ 25일 오전 서울 양재 aT센터에서 개최한 제8회 코리아 핀테크 위크 2026 개막식에서 카카오페이가 최신 핀테크 기술과 서비스를 선보이고 있다./사진=이명근 기자 qwe123@ 25일 오전 서울 양재 aT센터에서 개최한 제8회 코리아 핀테크 위크 2026 개막식에서 토스가 최신 핀테크 기술과 서비스를 선보이고 있다./사진=이명근 기자 qwe123@</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Wed, 25 Nov 2026 05:51:03 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">네이버페이 부스 전경 ⓒ투데이신문 삼성생명·삼성화재·삼성카드·삼성증권이 공동으로 마련한 통합 금융 플랫폼 ‘모니모’ 부스에서는 ‘복잡한 금융을 하나의 대화로’라는 문구가 관람객을 맞았다. 모니모 부스 전경 ⓒ투데이신문</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 00:00:09 GMT</p>
           </div>
         </div>
       </div>
@@ -145,13 +158,13 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:01</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 8</span>
+              <span style="font-size:11px;color:#888;">⭐ 11</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE44UzViRWtmcjB0em9YVUQ4SXpFZG1EcW5NWkpseEd1RnNpcnpPcWotWTJCb1ZYbHc5VlhVdEZabEdQZE56MG9lUA?oc=5" target="_blank" style="color:inherit;text-decoration:none;">핀다는 은행으로, 한패스는 해외로…핀테크 6곳이 밝힌 다음 사업 - 플래텀(Platum)</a>
+              <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTFBpazJzRl95X3REU1hlMndwWEQwRjhVX0hhZWE5eFpaZm1wWjI2V2NsTEVrdk1RSHJ1UHZhMzA1NjNDQjlUSmxCYnFlM0R6enN5TEVuNWs1akFHcnhMVUlNckQ4YzFZNEliYXU5R1hyLU9JUDNwTTctclJkZFk?oc=5" target="_blank" style="color:inherit;text-decoration:none;">다가오는 토큰증권(STO) 시대…&quot;네 개의 관문 열려야 첫 거래 시작&quot; [코리아 핀테크 위크 2026] - 한국금융신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">대출 비교 플랫폼 핀다는 은행 설립을, 외국인 금융 플랫폼 한패스는 해외 시장 진출을 다음 사업으로 내걸었다. 안중현 핀다 최고제품책임자(CPO)는 98개 제휴 금융사의 대출 조건을 비교하는 서비스를 운영하며 쌓은 고객 데이터로 AI 신용평가와 상품 설계를 하고 있다고 설명했다. 개인 투자 분야에서는 AI로 투자 전략을 직접 짜는 서비스 두 곳이 나왔다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 03:53:21 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">/ 사진= 한국금융신문(2026.11.27) 다가오는 토큰증권(STO) 시대…&quot;네 개의 관문 열려야 첫 거래 시작&quot; [코리아 핀테크 위크 2026] 이미지 확대보기 / 사진= 한국금융신문(2026.11.27) 다가오는 토큰증권(STO) 시대…&quot;네 개의 관문 열려야 첫 거래 시작&quot; [코리아 핀테크 위크 2026] 이미지 확대보기 &quot;최인수 신한투자증권 디지털자산부 부서장은 27일 서울 양재 aT센터에서 열린 '코리아 핀테크위크 2026'의 금융투자협회 주관 세미나에서 이 같이 설명했다.최 부서장은 이날 '글로벌 온체인금융 동향과 STO 전망'을 발표했다.토큰증권과 디지털자산기본법 두 법이 만나야 궁극적으로 온체인(on-chain) 증권과 대금의 동시결제(DvP, Delivery versus Payment)가 열리고, 그 단계 시점이 투자자 및 소비자 효익이 있는 시점이 될 것이라고 전망했다.최 부서장은 온체인 금융에 대해 자산, 결제수단, 실행이 한 원장에서 만나는 것이라고 설명했다.주식, 채권, 펀드, 실물 권리를 기록하는 토큰화 증권, 스테이블코인과 예금토큰은 결제수단, 그리고 스마트 컨트랙트는 이자, 배당, 담보, 정산을 조건에 따라 자동 처리하는 것이다.그 결과 증권과 대금의 동시 결제(DvP), 24/7(24시간·1주일) 결제로 권리 및 담보 이동이 가능하다.이 때 전제가 있다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 12:03:37 GMT</p>
           </div>
         </div>
       </div>
@@ -163,49 +176,31 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:02</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 7</span>
+              <span style="font-size:11px;color:#888;">⭐ 10</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1HcnRYWldneUhYenlvVGhQU0dHcDhld3BWNHFJbjRZcW9zYVB6NjU5ak8zcmliSWFYaEZ4M1g4OFFyRUprWXBXS1dXYTNyRm5DZDctVjJ6bGItRXFnV0pkQ3FKOFVTdHpLaVRB?oc=5" target="_blank" style="color:inherit;text-decoration:none;">AI에이전트가 결제하는 시대…카드·페이사 리더들이 진단한 앞날은 - 비즈워치</a>
+              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFB6eld1SllpdmFuUGZ2cmxJRWR6ZDdjR1pLOWx6VWtsSXZtenlLYzZaUXVubWhpT1RneU84MENxckN2VnpwZ1ZOV3g2RDRGcno3YVFlbHVBTmROOTRyd3FaYnZ4cjJDWWRidDJv?oc=5" target="_blank" style="color:inherit;text-decoration:none;">핀산협, ‘코리아 핀테크 위크’서 생활밀착형 서비스 소개 - 비즈월드</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">25일 코리아 핀테크 위크 2026에서 김영진 금융결제원 글로벌사업부장이 '해외 QR 결제 시장의 오늘과 내일'을 주제로 발표를 진행 중이다./사진=김정후 기자 kjh2715c@ 김영진 금융결제원 글로벌사업부장과 김억 카카오페이 글로벌사업담당 부사장, 김형우 트래블월렛 대표가 연사를 맡았다. 이후 진행된 'AI 기술과 결제의 현재와 미래 세미나'에서는 카드업계 임원들이 AI기술과 결제 서비스의 앞날을 진단했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 22:30:03 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">개인맞춤형 금융과 해외송금, 인공지능(AI) 투자 등 생활밀착형 서비스 사례를 공유했다. 오는 2027년 1분기 출범을 추진 중인 ‘핀다뱅크’와 AI 에이전트를 활용한 초개인화 서비스 구상도 소개했다. 문호준 뉴지스탁 본부장은 퀀트 투자 플랫폼 ‘젠포트’와 AI 서비스 ‘포트AI’를 결합한 투자 서비스를 소개했다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 12:11:00 GMT</p>
           </div>
         </div>
       </div>
-      <div class="news-row" data-tag="AI">
+      <div class="news-row" data-tag="Fintech">
         <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:03</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 6</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE02Y2RCNGdVbFd2Slkyc2ZWc1gzU0hOWDBUOWVaN01BWnZLM0ZEZ0lvYU9zUmJ3VHNMaU5COGNOdTQwSUhtcTBkd0l4QnRxb2ZfMENIc20yRU5hUQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">'피지컬 AI' 분투하는 제조·해양…부산 핀테크가 뒷받침한다 - 한국경제</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">“정제되지 않은 데이터와 실증 현장을 갖춘 부산이 ‘제조 AX(인공지능 전환)’ 실현을 위한 최적지입니다. 김종철 &quot;부두 하역장비부터 용접 기술까지…항만·조선 현장을 AI 실증 무대로&quot; ”김종철 부산정보산업진흥원장(이하 진흥원·사진)은 지난 16일 한국경제신문과의 인터뷰에서 “부산은 항만 인프라와 조선·물류라는 거대한 산업 현장을...</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 07:03:04 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Fintech">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:04</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 6</span>
+              <span style="font-size:11px;color:#888;">⭐ 9</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYUTdqd0JxekdZelEtaVN3UWpRYTRvMTBxeGUwZVB4Znd3Vk1GWUtxMllsYU90ZDItdlFia1FRMWZyRlNsS3hLcXdyZHJSMGJaZjFYQTBR?oc=5" target="_blank" style="color:inherit;text-decoration:none;">베일벗은 스테이블코인 규제…은행·빅테크 셈법은 - 지디넷코리아</a>
+              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9zazRrTnpVOHpMX0JkLXVXX2ZFMXZ6Rk4taEdoekw5cVBabUprTUI4N3RaVEUwZjNnc2NXWHlQMVprT05LU0M2blZmcWRPdWsyMDlleUVKeFAyZWpHbjFxNmgxS2FlNG84LVFj0gFvQVVfeXFMTU9ZZnhKTUJCVGtLaEZUblJiaFYwYVF2UlJITWExN25rUE5tYVlZV3U3T2tydGVjekJtdDI3WnpScnAxZlV3V0YwM1d3TXFoX24xMHNIV0JtWlFqWFpfVlhFaE1ISGpuOHVDWFZzaXNr?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[핀테크위크2026] 최인수 신한證 부서장 '토큰은 포장일 뿐, 수익원 아니야' - 한국아이닷컴</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">스테이블코인 발행 규제가 가시화되면서 핀테크·기술기업과 시중은행, 증권·카드 등 비은행 금융기관의 셈법도 복잡해지고 있다. 디지털자산기본법 제정안이 스테이블코인 발행 초기 단계에서 은행권 과반 지분 컨소시엄 중심의 발행을 허용하겠다는 안을 고수하면서, 각 업권별로 지분 구조와 준비자산 관리, 결제·정산 접점을 두고 유리한 고지를 점하려는 움직임에 나설 것으로 관측된다. 24일 정부서울청사에서 금융위원회는 가상자산위원회를 개최하고 ‘디지털자산업의 혁신과 이용자 보호에 관한 법률(디지털자산법)’ 입법 추진 방안을 발표했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 24 Nov 2026 06:00:06 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">&quot;시행 직후 MTS서 상품 볼 가능성은 반반…소액 분산 투자해야&quot; 최인수 신한투자증권 디지털자산부 부서장이 27일 서울 서초구 양재동 aT센터에서 열린 '코리아 핀테크 위크 2026'에서 '글로벌 온체인금융 동향과 토큰증권(STO) 전망'을 주제로 발표하고 있다. 사진=조채원 기자</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 23:52:11 GMT</p>
           </div>
         </div>
       </div>
@@ -215,51 +210,69 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:05</span>
+              <span style="font-size:11px;color:#888;">오전 9:04</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 6</span>
+              <span style="font-size:11px;color:#888;">⭐ 8</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pR2lERTdzRnZ5SlRFQjgxaUJaTm9fSjBhNnFaeGt1czZNZEN5WFROUmhLTUs3a0JjOU81dHQ3QlpfdS1ERU1ZRFBrRk4wZw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">우길수 아톤 대표 “AI 해킹·양자 위협 시대, 금융보안 해법은 '검증'” - 전자신문</a>
+              <a href="https://news.google.com/rss/articles/CBMickFVX3lxTFBreXE5TkRlZFlpc3BIVUhma1FqbzdQcUdEdVF3QVBPNU1WcUtocEk5LTdTZjlHU0JTSTVkdDRQOXZxYmRER3R4UW5reGNpblRHZnFHQTg0MndzUWpxbFAtd0V3RUtkdnNHeTNHQWRULXFsZw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">핀산협, '코리아 핀테크 위크'서 생활 핀테크 혁신사례 소개...신금융 발전 가능성 공유 - 오피니언뉴스</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">아톤은 인공지능(AI) 기반 자동화 해킹에 대응해 이상 행위를 탐지하는 데 그치지 않고 사람과 AI 에이전트의 신원, 개별 금융거래 요청의 정당성을 검증하는 인증 중심의 금융보안 전략이 필요하다고 27일 밝혔다. 우길수 아톤 대표는 전날 '코리아 핀테크 위크 2026'를 통해 “공격이 자동화된 만큼 방어도 탐지에서 검증으로 옮겨가야 한다”며 “사람뿐 아니라 AI 에이전트와 개별 거래 요청까지 정당한지 증명할 수 있는 인증 체계가 필요하다”고 말했다. 최근에는 AI 에이전트의 개별 거래 요청을 전자서명으로 검증하는 인증 솔루션 'AI 에이전트사인'을 선보였다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 00:17:08 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">핀산협은 이번 세미나에서 개인맞춤형 금융, 해외송금, AI 기반 투자 등 일상생활과 밀접한 핀테크 서비스의 혁신 사례를 소개했다. 개인 투자자가 자신만의 투자전략을 직접 설계하고 실행하는 새로운 투자 문화의 가능성을 제시했다. 문명덕 프랙탈에프엔 대표는 ‘리틀버핏을 활용한 주식투자 포트폴리오’를 주제로 개인 투자자가 자신만의 투자전략을 설계하고 성과를 검증할 수 있는 주식투자 플랫폼 ‘리틀버핏’을 소개했다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 05:36:54 GMT</p>
           </div>
         </div>
       </div>
       <div class="news-row" data-tag="Fintech">
         <div style="display:flex;gap:10px;">
           <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:05</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:11px;color:#888;">⭐ 7</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE0yTDBNdU1GR0V1UGNtRWZFMVlBT2RzS2pmTFl4b3g3aHY3ak1UcGFoZDc1NzVjR3NlNVQ1TlRmVUN1RGx4Mnl3OXhwYU93dEliNTBFd1NCbHFVYzgtaHdxN0NJTlF2ODNjVUNz0gFvQVVfeXFMUEZ1NU4yX2p4MWJtZVprcVBvbl9OQklCaFU0SF93eElFYXo5X20tYmxFSE55d3RjalJFR3dqVGtCd2VqZXNTVlhjck5xdXpoTGcxX2hmU3JRejVORW1CRUsyNnFGVGI2VVMwZjhvZ2I4?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[KOREA FINTECH WEEK 2026] 국경 넘나드는 QR결제, 결제망 연계 확대·안정성 확보 과제 - 한국보험신문</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">김억 카카오페이 글로벌사업담당 부사장이 지난 25일 서울 서초구 양재 aT센터에서 개최된 ‘코리아 핀테크 위크 2026(KOREA FINTECH WEEK 2026)’에서 ‘Cross-Border QR 결제시장의 미래 (인바운드 및 아웃바운드 시장 진출전략)’를 주제로 발표하고 있다. 국가 간 결제 인프라 연계가 확대되는 가운데 카카오페이는 현지 간편결제 사업자와의 제휴를 통해 해외 결제 시장에서 입지를 넓히고 있다. 김형우 트래블월렛 대표가 지난 25일 서울 서초구 양재 aT센터에서 개최된 ‘코리아 핀테크 위크 2026(KOREA FINTECH WEEK 2026)’에서 ‘아시아 QR결제시장의 최근동향 및 발전방향’을 주제로 발표하고 있다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 15:00:00 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="AI">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:06</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 5</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
+              <span style="font-size:11px;color:#888;">⭐ 6</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBsczVraEZDakZmS2xRR0pZYjU4SjFSWG0xRFJRWXk2VXkzYTcta0hWWGNsUy15Q3lfWHpNaGh2SVVHTXVwdnlFQlhvbUxPaHV2QmdRNG5oTElZakpVaUctT0l5VDV5bEVNU0ppN2p2eXXSAXRBVV95cUxNMGRMd3RLclpYLWZwZDBOblRpdnpEZy0tTHhtdlBGcWp3bmIxRWpQdEktdWxHVmZndVBFYkN1NmFxNkVpMGZBNHpJbVhDa1htSmY2QmlzZ2F1cl90b0I0N05RR21NWDNyTWwwRjVXbXZfZXU4Ng?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[금융新세계] 생체인증 활용 스테이블코인까지…핀테크, 미래 금융 주도권 경쟁 - 주간한국</a>
+              <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyNUVVS1ptXzVSOEhzdG1GWE5TZmxIMDM5elQyY3phU3dENWNyZG5FSnMwQUkzTGNydVlQS09FY0xaZlVXQVBLRjJ5Q2VZVnRDdldLVWd3WVZCdw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">에버에스지, '제9회 핀테크 아이디어 공모전' 장려상 수상 - 한국경제</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">[주간한국 손재하 기자] 핀테크업권이 생체인증 등 개인정보를 활용한 서비스를 늘리고 있다. 26일 서울 서초구 aT센터에서 열린 ‘코리아 핀테크 위크 2026’에 꾸려진 네이버페이 부스에 마련된 생체인증 서비스. 신한카드도 이날 부스에서 자사 앱 ‘말로SOL페이’를 활용한 실손보험금 청구 서비스를 체험할 수 있도록 했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 13:26:28 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">“예전에는 8주면 납품했는데 지금은 30~40주가 걸립니다. 경쟁업체 중에는 1년이 걸리는 곳도 있습니다. ”미국 조지아주 애틀랜타에 있는 가온전선 미국법인 사무실에서 만난 손태원 법인장은 인공지능(AI) 데이터센터용...</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 30 Nov 2026 01:07:58 GMT</p>
           </div>
         </div>
       </div>
-      <div class="news-row" data-tag="Fintech">
+      <div class="news-row" data-tag="AI">
         <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:07</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 5</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
+              <span style="font-size:11px;color:#888;">⭐ 6</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9pd0pPbjZWMW9CeFF1Vkh0QXpYLVBUSHdTcDBCdkdWVzEtRzgtaFVzZDJRaUhlM0JzWHFFNk1DS2R1NXdFUW5jNGhSTzFvd3hZazl0NEJKekthdG10RjJPT1F3bHo2eDg4aG5UeEx2N1BmZw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">네이버페이(Npay), ‘코리아 핀테크 위크 2026’서 장정맥 인증 ‘Npay 핸드사인’ 등 혁신기술 선보여 - NAVERCorp.</a>
+              <a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQOW1wV2IwSk8xaHNIWGFWQ0FKVl9qRDNuOXZkVFQtLXdjT2gwbS1fMkFrcEdrdnhrT0RNT3diRDdsVkMzWGdZZUxUc0VZSWpHTHdpSXNMZm1LOHJ2Sk4yZDNHQUF0Umdpcm5CcEdEVmd5bWczb0ZlU0k1OUhLenpEcXd1Tko0OWc?oc=5" target="_blank" style="color:inherit;text-decoration:none;">AI가 내 돈까지 관리한다고? '코리아 핀테크 위크 2026'에서 확인 - 대한민국 정책브리핑</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">네이버페이(Npay, 대표이사 박상진)가 ‘코리아 핀테크 위크 2026’에 참여해, 장정맥 인증기술인 ‘Npay 핸드사인’ 등 다양한 혁신기술을 선보인다고 25일 밝혔다. ‘결제를 넘어선 확장’을 주제로 한 이번 Npay 부스에서는 오프라인 통합 단말기 ‘Npay 커넥트’를 기반으로 확장할 수 있는 다양한 기술과 서비스를 통해, 일상 속 결제 경험이 어떻게 달라질 수 있는지 직접 체험할 수 있다. 부스에서는 ‘Npay 커넥트’에 연결된 장정맥 인식기를 통한 'Npay 핸드사인' 결제와 현재 제공중인 ‘Npay 보험금 청구’ 서비스를 연결해, 진료비 결제 후 곧바로 보험금 청구를 진행할 수 있는 과정을 시연한다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Wed, 25 Nov 2026 02:12:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">올해는 총 140개 기업·기관이 115개 부스에 참여했다. KB금융그룹 부스에서는 인공지능을 활용한 금융 서비스를 소개하는 전시를 확인할 수 있었다. 이번 '코리아 핀테크 위크 2026'은 미래 금융을 조금 더 구체적으로 살펴볼 수 있는 자리였다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 05:05:26 GMT</p>
           </div>
         </div>
       </div>
@@ -271,13 +284,13 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:08</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 4</span>
+              <span style="font-size:11px;color:#888;">⭐ 6</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE13NG9TMnpwa1J1b20xaGZEampHeUZrekM1eVB0WFpKbGY3TFMwWFYxV0ZNWUNMYWpRT0xhTUUyQ01lMS1LMTZIX0QzQndrLVJERmtzUTdvejBCeHVLTzkwRNIBeEFVX3lxTE5Pd0RMWm5BRFIzVTRoUVZfekIwZ1lCMF9TdHZNYkxjLWZJTWFUS3JVQmFFajlVbkVfZXNFemprUTBwUVpVaWY4Tko5VzhyaVU3ZzBFTXBNOEZtODhMamhsX0ZrcEhGeWpoQ0JQRlVsRVdGazdPYy11ZQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">KB국민은행, 핀산협과 맞손…&quot;핀테크 기업 성장 지원&quot; - 뉴시스</a>
+              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xQVlQMURxMEowWDEwUGxUQ1ZZaGZOWlFBVUdhajFQYTliek1aa1BSWnQtcUFVRnJYbjFST011MjRjaFhnLVdkTFBhZkpfdw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">AI가 대출 찾고 앱으로 계 탄다…핀테크가 바꾼 생활금융 - 전자신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">[서울=뉴시스]KB국민은행은 26일 한국핀테크산업협회(핀산협)와 업무협약을 맺고 핀테크 기업 성장 및 외환·결제 혁신에 나선다고 밝혔다. (사진=KB국민은행 제공). [email protected]</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 06:59:07 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">고객이 대출을 알아보기 전에 만기나 신용점수 변화를 파악해 유리한 조건을 제안하고, 기존 대출 비교 과정에서 확인한 수요를 바탕으로 자체 상품도 설계한다. 티웨이브는 모바일 계모임 플랫폼 '아임인'에서 목돈이 필요한 시점에 따라 돈을 받는 순번을 고를 수 있도록 했다. 계모임으로 모인 이용자가 앱에서 다른 활동도 이어갈 수 있도록 서비스를 넓힌 것이다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 06:16:13 GMT</p>
           </div>
         </div>
       </div>
@@ -289,13 +302,13 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:09</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 4</span>
+              <span style="font-size:11px;color:#888;">⭐ 6</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CdDVZS1ZzckpHT0ZNdVlqLXUwTUEyalZ3THNTeDR0R3VSQndjNC1RM1FOUWhYN3NSLVVUcEs5RzdNOVNWT2J3djEwUE9ZdUxFRHV1OUx1dURxZw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">안랩블록체인컴퍼니, AI 에이전트 기반 스테이블코인 결제 인프라’로 한경 핀테크 대상 테크 최우수상 - 한국경제</a>
+              <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE80b283WGdsMUpvVC1DdDMybzI5VFNERi1wUVlaSnFyamsyU2NLbzVZOG1IRXp2OFluM0k0NllTdUJNUmlOU01HQTdkZjZwaEpXOG8wUVJn?oc=5" target="_blank" style="color:inherit;text-decoration:none;">핀박스, 신용 사기 위험 통합 플랫폼으로 싱가포르 글로벌 핀테크 해커셀러레이터 2026 GXS 은행 과제 우승 - 지디넷코리아</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">[속보] 한국은행, 기준금리 3%→3.25% 인상강경주 한경닷컴 기자 memory@hankyung.com 26일 한국은행 금융통화위원회는 통화정책방향 회의에서 기준금리를 연 3.0%에서 연 3.25%로 0.25%포인트 인상했다. 지난 7, 8월 연속 금리 인상에 이어 지난달 동결로 숨을 고른 뒤 다시 인상 재개에 나섰다...</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 01:00:15 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">해당 솔루션은 심사 한 번으로 신용 위험과 사기 위험을 점수화하고 대출 상환 데이터를 반영해 심사 정책을 개선해 주는 제품이다. 센티넬 AI는 심사 한 번으로 신용 위험과 사기 위험을 함께 점수화하고 각 결과의 근거를 설명한다. 센티넬 AI 기반 신규 통합 리스크 플랫폼</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 15:10:03 GMT</p>
           </div>
         </div>
       </div>
@@ -310,10 +323,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFB1VVpLWWJtZW9LTGo2aVRYS3JNdHVOZFFSTUZkcmk5VEJTVk5UOTlsc3JOTGptTUZmUWh4YTJ6ay1rVHpJY1ROQ2xoQTVtZw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">계약부터 회수까지 데이터로 검증…프리핀스, 핀테크 위크서 ‘ABFI’ 공개 - 매일경제</a>
+              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Gb3BMYWgxRTdWVDNfZFZRRGlnLUgwMU5ZaEZGRm1kaU4tbEs3UjBTNVZMTUQ2Y0pnNXRNT21JVzI0aFF1RTZvUW01UlJydw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[정유신의 핀테크스토리]음악이 금융자산이 된다 - 전자신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">사진 확대 차인환 서울대기술지주 대표와 신상용 프리핀스 대표(오른쪽)가 25일 서울 양재 aT센터에서 열린 ‘코리아 핀테크 위크 2026’ 투자 협약 MOU를 체결한 뒤 기념촬영 하고 있다. [프리핀스] 금융기관용 솔루션(RMS·Risk Management Solution)는 금융기관의 심사와 사후관리를 지원한다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 05:13:48 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">음악이 감상의 대상을 넘어 새로운 투자 자산군으로 발전하고 있다. 뮤직카우가 개별 음악의 저작권료 수익에 대한 권리를 소액으로 나누어 일반 투자자도 거래할 수 있도록 사업화한 것이다. 주식시장에서 기업의 실적과 성장성에 대한 평가가 주가에 반영되듯, 음악 저작권 시장에서도 개별 음악의 미래 수익과 위험에 대한 판단이 거래가격에 반영된다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 07:00:00 GMT</p>
           </div>
         </div>
       </div>
@@ -328,28 +341,28 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5id3I4cEI2ejhxVHN4bzdWSmdCamhRVnZxYV82dzVaSVRxQjlhX2FBLV9ZcDE0d0pxektZSHBOemZISWxhcjZlWUozYTduM1lDU0FxamxXMnVhSmRyMkhoOQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">역대 최대 '핀테크 위크'…한국핀테크지원센터, 기업 성장·글로벌 도약 지원 - 아시아경제</a>
+              <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE1BWDc3MjBoOVZpOEdUX3kxbl9iUFI1SGtJY0RRQ3ZpLTNIZ1ktVXBwN1FuUEJfbGdIaW9uWHdmcHQ5S291c0d4SUFNX2xGR0lvZ3k4N1gyZUVzdmlVS3Z6UzNHNWRNSHdaSlc2RWMyNzHSAXRBVV95cUxOdlF1cm9zcHk1ZDZjb0t6elA4cVQyVTg2dldGT3hRaFROMkFCR05yUy1uaDNFSGplQjVPN1FuYmtfd3ZzNHpKeXp3NzE2TnlJTnloMmhQb2FvYVgtZU5wbWxIYVNEOWRvMHlad2E1aHRVX0Vidg?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[위기의 핀테크 ⑥] 핀산협 회장 “중소 업체 생존 기로… 제도권 안착 시급” - IT조선</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">국내외 혁신 주역 한자리에 성백규 한국핀테크지원센터 산업정보부장은 &quot;이번 행사는 현재 금융 시장에서 화두가 되는 다양한 주제를 다룬 것은 물론 핀테크 투자, 재테크, 취업 멘토링 등도 강화했다&quot;며 &quot;그간의 행사 운영 경험을 바탕으로 관람객들이 자연스럽게 교류하고 네트워크를 형성할 수 있도록 했다&quot;고 말했다. 김건 한국핀테크지원센터 이사장은 &quot;올해 코리아 핀테크 위크는 국내외 핀테크 기업, 금융사, 투자기관 등이 기술과 경험을 공유하고 실질적인 사업 기회를 모색할 수 있도록 준비했다&quot;며 &quot;다양한 세미나 구성을 통해 업계 관계자와 국민들이 많은 정보를 얻어갈 수 있도록 했다&quot;고 말했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 00:23:24 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">핀테크 기업이 상장해야 투자자도 회수를 하고 다시 투자를 하는데, 네카토 외에는 그런 회사가 나오지 않으니 투자가 많이 줄었다. ㅡ 회원사가 많다. ㅡ 임기</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 21:30:00 GMT</p>
           </div>
         </div>
       </div>
-      <div class="news-row" data-tag="AI">
+      <div class="news-row" data-tag="Fintech">
         <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:12</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMTTcxM2l0aWJSazd4TjdBVGxhdHRKSXpLazRFem1IdEc0Sl95LXEtT0RGN29OY2hBaEwwT09BekJpZUtSV0xjb1lYZ2R6Q0JtRDVNNUtPQW5Nd00zclpvenI2elQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">백석대 핀테크전공, '코리아 핀테크 위크 2026' 4년 연속 참가 - 중도일보</a>
+              <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFAxbGRrcHV4ZFRvUWEwc29YVExPeUZ5eTBXMGIzVXBHLVVtS2p6dmtJSnozMmlHZnlncmVCOFlkUUVHQnd0ZHVYbEhUaDdfcE1KRG5OYy1kNl9zUjFxM1FtQ01DMWh2bjJ3dDUtaWNyU0xLWVE?oc=5" target="_blank" style="color:inherit;text-decoration:none;">테더, 아르헨티나 핀테크 레몬에 투자...중남미서 디지털 달러·금 토큰 확대 - 디지털투데이</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">백석대학교(총장 송기신) 첨단IT학부 핀테크전공(주임교수 지세현)은 25~27일 서울 서초구 양재동 aT센터에서 열리는 국내 최대 핀테크 박람회 '코리아 핀테크 위크 2026'에 참가한다고 밝혔다. (사진=백석대 제공) 백석대학교(총장 송기신) 첨단IT학부 핀테크전공(주임교수 지세현)은 25~27일 서울 서초구 양재동 aT센터에서 열리는 국내 최대 핀테크 박람회 '코리아 핀테크 위크 2026'에 참가한다고 밝혔다.금융위원회가 주최하는 이번 행사는 '다음 금융은 이미 시작됐다(Beyond Finance, Into the Future)'를 주제로 열리며, 140개 기업·기관이 115개 부스를 운영하고 36개 프로그램을 선보인다.AI 기반 지급결제, 금융 보안, 디지털자산, 은행권 슈퍼앱 등 금융산업의 최신 기술과 혁신 동향을 살펴볼 수 있는 전시와 세미나가 진행된다.특히 핀테크전공 학생들은 행사장 채용관에서 관심 기업 담당자들과 직접 면담하고 인터뷰를 진행하며 취업 기회를 모색한다.빅테크·핀테크 기업의 채용 정보와 취업 멘토링이 마련되는 마지막 날 '국민참여 DAY'에는 재학생들이 참여해 기업별 채용 절차와 직무 역량, 포트폴리오 준비 방향 등을 확인할 예정이다.지세현 주임교수는 &quot;코리아 핀테크 위크는 학생들이 금융산업의 최신 기술과 혁신 동향을 직접 경험하고 미래 진로와 취업의 기회를 넓힐 수 있는 뜻깊은 자리&quot;라며 &quot;산업 현장과의 교류를 강화하고 현장의 수요와 기술 변화를 교육과정에 반영해 실무역량을 갖춘 미래 금융인재를 양성하겠다&quot;고 밝혔다.천안=하재원 기자</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 05:07:17 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">[사진: 셔터스톡] [디지털투데이 황치규 기자]테더가 아르헨티나 디지털자산 핀테크 기업 레몬에 투자했다고 밝혔다. 테더는 이번 투자로 중남미 지역에서 자사 달러 스테이블코인 USDT와 금 토큰 XAUT 활용 사례를 확대한다는 계획이다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 12:21:59 GMT</p>
           </div>
         </div>
       </div>
@@ -364,10 +377,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE13MmxpUVJqdHFTSlJaWXk5WnBsZEU1XzltN1pkSTJXSG80VXphZG5Sc3BOQkMtQVYzM0R4UGc4NVYyT1dYbjFhLWMxQTVzWF9Va0R6YmhZcjBsLXMtd3ROSUc2aWJoOXFtaElvVWFrWGE5Q2Fv0gF0QVVfeXFMTXcybGlRUmp0cVNKUlpZeTlacGxkRTVfOW03WmRJMldIbzRVemFkblJzcE5CQy1BVjMzRHhQZzg1VjJPV1huMWEtYzFBNXNYX1VrRHpiaFlyMGwtcy13dE5JRzZpYmg5cW1oSW9VYWtYYTlDYW8?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[위기의 핀테크 ⑤] 제도가 키운 해외 디지털 금융… 국내는 대형사 중심 - IT조선</a>
+              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE0xdGNMa3BOY3BXWHF0dkxoYXlDT1M4djhVYmtDdGtTVjVnVkx6YmFod1NwMWM0Vmc5Y0lQZFdBV0xJempwZ0dOZkkzOWRJaFphZk1lLWcxem8ybll4WGl1S2FzMHdpR1F3RVlJ0gFvQVVfeXFMUGRQdG03LWd3dXBNYVZqRTZrR3NlU2NvQTlrUFRsNy1Na1hXclNyTmxJanR0QndHVVZHdzBma25mWWYtWXFmWVdud00ySW1YdGRSR3V1OGNQX2hxMng4cXNfb2VnMGdla3hSb2lTMFRn?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[KOREA FINTECH WEEK 2026] 역대 최대 핀테크 축제… 금융 AX·신뢰체계 화두 - 한국보험신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">27일 삼정KPMG에 따르면 올해 상반기 국내 핀테크 투자 규모는 8억9900만달러(약 1조2000억원)로 글로벌 전체의 1%에도 못 미쳤다. 2026회계연도 순매출은 25억달러(약 3조4000억원)로 19% 늘었다. 지난해 매출 60억달러(약 8조원)에 세전이익 23억달러(약 3조1000억원)를 내 5년 연속 흑자를 이어갔다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 21:30:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">지난 25일 서울 서초구 양재 aT센터에서 열린‘코리아 핀테크 위크 2026’에서 참가자들이 부스를 돌아보고 있다. 글로벌 핀테크 박람회 ‘코리아 핀테크 위크 2026(KOREA FINTECH WEEK 2026)’이 27일 서울 서초구 양재 aT센터에서 막을 내렸다. 이 위원장은 이 자리에서 ▲기술과 금융의 융합을 통한 성장 지평 확장 ▲새로운 기술을 활용한 포용금융 실현 ▲혁신 속도에 걸맞은 금융안전 강화 등 3가지 정책 방향을 공유했다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 15:00:00 GMT</p>
           </div>
         </div>
       </div>
@@ -382,10 +395,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1YUEF5REVsdHAtMTFPXzBYM2ZqeWhGdGdjSVY3ZFdQdTRNYWRzejBDOVNtamVXUGxaQm1uVjVTRmtsQTQyQkpSbF9CMlk0VFZzN1ctMXg3TnhSNUplRndIZFlIODhuTGNQdFpxUg?oc=5" target="_blank" style="color:inherit;text-decoration:none;">아톤, 코리아 핀테크 위크 2026서 AI·양자 시대 금융보안 발전 방향 제시 - 데이터넷</a>
+              <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE51cTFXREU4NFZlRHFJX3R5bk5IMVlEbmdsZ3hQRFdVRTZLYTlnWjl4NzRYLVU2bE42N3RHVzlVdl9qanp2NWdqdWJ5cHFkR0VUUEhfdHpwWlRkRXYyanh0NlFIRmxsbjY5?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[경제 트렌드] 금융위, 제 8회 '코리아 핀테크 위크 2026' 성료…기술이 만들어갈 미래금융의 새로운 가능성 모색 - 시사캐스트</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">아톤(대표 김종서·우길수)은 ‘코리아 핀테크 위크 2026’에 참가해 AI 기반 자동화 해킹과 양자컴퓨터 위협에 대응하기 위한 금융보안 및 인증 산업의 발전 방향을 제시했다. 우 대표는 “공격이 자동화된 만큼 방어도 탐지에서 검증으로 옮겨가야 한다”며 “사람뿐 아니라 AI 에이전트와 개별 거래 요청까지 정당한지 증명할 수 있는 인증 체계가 필요하다”고 강조했다. 금융 서비스의 연속성을 유지하면서 암호 체계를 전환해야 하는 만큼 기존 시스템과의 호환성 및 단계별 적용 방안도 함께 고려할 필요가 있다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 00:00:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">금융위원회 이억원 위원장은 환영사를 통해 “AI, 블록체인 등 새로운 기술이 만들어가는 새로운 금융인 ‘다음 금융’은 이미 우리 앞에 와 있다”며, 새로운 시대의 안전한 금융을 위해서 제도적 변화를 과감하게 추진하겠다는 포부를 밝혔다. 이억원 위원장은 기술과 금융의 융합을 위한 금융 AX, 디지털자산법 등 제도적 기반 마련, AI 및 데이터 분석 기술을 활용한 포용금융 확산, 혁신에 비례하는 금융 안전 제고 등의 비전을 공유했다. 유수영 원장은 “신용정보원은 신용정보를 안전하게 모아 관리하는 데서 한 걸음 더 나아가, 흩어진 데이터를 연결하고 활용해 금융산업의 AI 전환을 뒷받침하고자 한다”고 밝혔다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 30 Nov 2026 00:47:43 GMT</p>
           </div>
         </div>
       </div>
@@ -400,10 +413,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE5jZVF3X2thaTRuZ1ROX3VycE92eW5EUDdDeGIzVjU5Mm5sLW1BcVBjek05S0VzZjl0bnEyYVRtRVBsNVJEYkRpSHM0TjhtYjRpS3MzVW51cXFXbkxsaXpiVDBrV2YyZWpCcjJoVWpndw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">“K-핀테크, 사자성(獅子城)서 세계 무대 두드렸다”… KB금융그룹, 싱가포르 현지 진출 지원 - 스마트경제</a>
+              <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1IdnlicENGZWk4MXQ0QmhISjZjaWhlRjc4V0Z5U3g1UFlnODFpeHRtTlZNaEJTNVZEWUtzWlM2czdpV25Yeko0a0tTS0Njai16N3hlaDFaMXc2XzZNdlU3RVZqV09QUHJZR185Vw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">쿠콘, 코리아 핀테크 위크서 '데이터·결제 인프라' 선봬 - 중소기업신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">KB금융그룹은 지난 19일 금융위원회, 한국핀테크지원센터와 협력해 국내 핀테크 스타트업의 해외 진출을 돕는 현장 프로그램을 진행했다. [스마트경제 복현명 기자] 아시아 핀테크 산업의 중심지로 꼽히는 싱가포르에서 국내 유망 스타트업들이 글로벌 자본과 시장의 문을 두드렸다. 기술력을 갖춘 신생 기업들이 해외 판로를 넓히고 투자 기회를 잡기 위해서는 정책 당국과 금융그룹, 현지 투자 네트워크가 맞물린 지원 창구가 필수적이다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 00:30:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">비즈니스 데이터 플랫폼 기업 쿠콘이 '코리아 핀테크 위크 2026'에 참가해 데이터·결제 인프라를 선보였다. 30일 쿠콘에 따르면 금융위원회 주최 '코리아 핀테크 위크 2026'은 '다음 금융은 이미 시작됐다'를 주제로 140여 개 기업·기관이 참여한 국내 대표 핀테크 행사다. 쿠콘은 이달 싱가포르 핀테크 페스티벌에 이어 이번 행사에서도 데이터 API와 글로벌 페이 사업을 선보이며 국내외 기업에 데이터·결제 인프라의 활용 가치를 알리고 협력 접점을 넓혔다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 30 Nov 2026 01:32:58 GMT</p>
           </div>
         </div>
       </div>
@@ -418,28 +431,28 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFA5eEY1MGwxUERfR1RYR3JoaXF0R1lIUkFpZ2FUSEF5Nm1QWTRucWYzVmJMSHhNaTVVZXFSTHhnbGVwb2FYYkxtbmNQSEN4UUlpNldsWG9KdnpwMU0yNWNNNzQzZ0ZmRV9Sdk9wa1puMNIBc0FVX3lxTE5GUlI2d2NraWZZNjUxQkRCSHNBWHdiZEVNVXptNXZuZFNWbWpTd0hwS1NGeHZ4Y0hQM1RNRER2eFFZSUdVREFCbWRNUWR0MEg2emlQMzByRl9XcGVRM090WU8ydUxYSXBhcmFtaEhDX0RsNlE?oc=5" target="_blank" style="color:inherit;text-decoration:none;">2026년 11월 27일. 오늘의 핀테크 소식을 알려 드립니다 - 핀테크투데이</a>
+              <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5id3I4cEI2ejhxVHN4bzdWSmdCamhRVnZxYV82dzVaSVRxQjlhX2FBLV9ZcDE0d0pxektZSHBOemZISWxhcjZlWUozYTduM1lDU0FxamxXMnVhSmRyMkhoOQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">역대 최대 '핀테크 위크'…한국핀테크지원센터, 기업 성장·글로벌 도약 지원 - 아시아경제</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">비씨카드는 블록체인 인프라 기업 DSRV와 손잡고 자체 결제 플랫폼 ‘페이북(Paybooc)’ 안에 디지털 자산 지갑을 구축해 스테이블코인 결제 기술 검증을 마쳤다. 글로벌 핀테크 ◆ 오늘의 핀테크 한줄 트렌드 및 시장 동향</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 15:05:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">국내외 혁신 주역 한자리에 성백규 한국핀테크지원센터 산업정보부장은 &quot;이번 행사는 현재 금융 시장에서 화두가 되는 다양한 주제를 다룬 것은 물론 핀테크 투자, 재테크, 취업 멘토링 등도 강화했다&quot;며 &quot;그간의 행사 운영 경험을 바탕으로 관람객들이 자연스럽게 교류하고 네트워크를 형성할 수 있도록 했다&quot;고 말했다. 김건 한국핀테크지원센터 이사장은 &quot;올해 코리아 핀테크 위크는 국내외 핀테크 기업, 금융사, 투자기관 등이 기술과 경험을 공유하고 실질적인 사업 기회를 모색할 수 있도록 준비했다&quot;며 &quot;다양한 세미나 구성을 통해 업계 관계자와 국민들이 많은 정보를 얻어갈 수 있도록 했다&quot;고 말했다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 00:23:24 GMT</p>
           </div>
         </div>
       </div>
-      <div class="news-row" data-tag="AI">
+      <div class="news-row" data-tag="Fintech">
         <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:17</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 4</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fc3VPZXFnZGNYczlhdi1xaks4dFd6UDRQWW45WHVlMXVWNlhxaC1mdXJhZVVITkhObGE2dDZGOXVrRzVZYjM0V0w3aHpqZkRoZ0loay1PaHE5N0FzQlJfUmh5SkF5ZFJL?oc=5" target="_blank" style="color:inherit;text-decoration:none;">우길수 아톤 대표 &quot;AI·양자 위협에 '검증' 중심 금융 보안 중요&quot; - 테크월드</a>
+              <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE45Wm9kS0xDQVdQYUVxZ1U0SmFoVF9NZmRDUWNoX1N0RTZYaFp5bDRUUjk1by1zdmJCb2UwRFBhLVZiWjhTelZVOFNZRWs3TTl2Y3g4bVd2bm5vM3AzbWp5bUZEeGJ1Uk9ZT2lIQmlCdEc?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[금융가 이모저모] &quot;도쿄에 기회있다&quot;…핀시티도쿄, 코리아핀테크위크 첫 참여 - 연합인포맥스</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">[테크월드=김혜진 기자] 사이버 위협이 갈수록 높아지고 있다. 이제 AI 해킹과 함께 양자컴퓨터의 암호화해독 위협까지 다가오는 가운데 우길수 아톤 대표이사가 금융보안의 무게 중심을 기존 탐지 중심에서 검증 중심으로 바꿔야 한다고 강조했다. 우길수 아톤 대표이사는 27일 '코리아핀테크위크 2026'의 '핀테크 보안 트렌드' 세미나에서 '핀테크 보안·인증산업의 성장과 발전 방향'을 주제로 발표했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 00:30:02 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">해외 금융회사의 일본 시장 진출을 지원하는 허브 역할을 하는 '핀시티도쿄'가 올해 처음으로 '코리아 핀테크 위크 2026'에 단독 부스를 차렸다. 현장에서 부스를 운영한 호소야 마사히로 핀시티도쿄 매니저는 지난 25일, 26일 이틀 동안 약 100명에 가까운 방문객이 부스를 찾았다고 전했다. 핀시티도쿄는 도쿄 시장을 보완할 수 있는 해외 기업을 발굴하고, 일본 진출을 지원하는 민관 합동기구다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 23:28:55 GMT</p>
           </div>
         </div>
       </div>
@@ -454,10 +467,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xaF9lWnZzQWRJOUtMRXNCMEVCQzNac3Y0Ul9VSE5kVG5PVGg1aWQxRWdlRUUxWC1sazNGLXJ4WWFrRVhSaDFfUXlYNHFXLXAtRGduaWNOamdaS0Uw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">KB국민은행, 핀테크기업 외환·결제 지원 - 뉴스핌</a>
+              <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE0td2F4WENfYlZFUjA4dHBiWC1CNXRTeTFMRC1BVXpad1lWN2lBU0ktcHFpWWhBblVvS3hZQ0pfWXdXbERHUzV6Y0ZQaDBLeGwzajUxdjVEakYzbzlEV2VBU1BBbFhmMm8zdmJrWmd1ekJLNVdSdVlJYjl2Z1U?oc=5" target="_blank" style="color:inherit;text-decoration:none;">핀테크 레몬페이먼츠, '저스트 미라클' 자선 골프대회 개최...포용금융 실천 - 빅데이터뉴스</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">교원임용시험과 법학적성시험(LEET)의 부정행위에 따른 응시 제한 기간도 최대 10년으로 늘릴 방침이다. 대학 간 부정행위자 정보 공유와 대학 재학생에 대한 학칙상 징계 근거도 마련한다. 최 차관은 &quot;부정행위 의심 사례를 철저하게 관리하고, 부정행위 확인 시 신고자에게 최소 1억 원 이상의 포상금을 지급하겠다&quot;고 말했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 07:34:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">-박준형·채연·이현이·황재균 등 셀럽 참여... 기부금 전액 소외 이웃에 전달 사진=레몬페이먼츠 제공 <저작권자 © 빅데이터뉴스, 무단 전재 및 재배포 금지></p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 30 Nov 2026 02:13:51 GMT</p>
           </div>
         </div>
       </div>
@@ -472,10 +485,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE1lUFU1UExhTVBxVmhQUE4tNmhCQ0ZLaVFGMFUyNUN4SFNGa2s4b3c5OG9WM1RHMzNXX0VsMDk4Rmt1dnp1TjNwbzMyaDVXZw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">KB국민은행, 핀테크 해외 진출 돕는다…핀산협과 협업 - 전자신문</a>
+              <a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE15eUpwcHdEbUxfdFFWTEp1bkE4a2k5Smc4UFo2UkhZS1NvQ0VqTGloRGhsNC1IT0o0TFM5dDI5SThNUkpBTklGUHRDRi1xNjV2N1RqWXJjcGU1UzZZS3lr?oc=5" target="_blank" style="color:inherit;text-decoration:none;">쿠콘, ‘코리아 핀테크 위크 2026’ 참가 - 뉴스와이어</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">한국핀테크산업협회가 KB국민은행과 26일 서울 여의도 KB국민은행 신관에서 '핀테크 기업 성장 및 외환·결제 혁신을 위한 업무협약'을 체결했다. 양사는 △핀테크 기업 대상 외환·결제 금융서비스 지원 △금융서비스 이용 편의 제고와 수수료 우대 방안 검토 △핀테크 산업 활성화를 위한 정보 공유 △핀테크 생태계 발전을 위한 공동사업 발굴 등 다양한 분야에서 협력할 예정이다. 핀테크 기업의 외환거래 편의를 높이고, 기업의 사업 특성과 금융 수요를 반영한 실질적인 협력 방안을 모색할 계획이다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 08:05:33 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">쿠콘닷넷 통해 300여 개 API 소개… 데이터·결제 서비스 활용 방안 제시 쿠콘 홍보대행 웹케시그룹 김도열 이사 02-3774-4743 이메일 보내기  장윤원 팀장 02-3774-4756 이메일 보내기  강민지 주임 02-3774-4755 이메일 보내기  이민주 주임 02-3779-9103 이메일 보내기 </p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 30 Nov 2026 02:00:00 GMT</p>
           </div>
         </div>
       </div>
@@ -490,10 +503,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE40UU52alFGZ09DaWpGd3dnQlZ3WEVuYnN0QXpOclpSQlJIZzZuNl81cmJQNnJoSzF6V1JKUExFX202N19kS1ZzZC04Q1FUd1FXaUxUdHNCYUFJYU9nZjlVUDdLRQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">은행이 과반, 핀테크는 최대 주주…원화 코인 복잡해진 주도권 셈법 - 에너지경제신문</a>
+              <a href="https://news.google.com/rss/articles/CBMiUEFVX3lxTE84MDBrY19wR3cwYm1ycWZ6STNhTnpkeHlmdmxseWJMLUk3ZjI1QkhxOGQwVVJYck9rM09Say1yU3NlX1RVQkZkY0lWczhtcXdR?oc=5" target="_blank" style="color:inherit;text-decoration:none;">&quot;지정대리인·위탁테스트 활용 핀테크에 연 1억2천만원 지원&quot; - 매일경제 마켓</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">은행권이 컨소시엄 과반 지분을 확보하되 빅테크·핀테크 기업이 단일 최대 주주가 될 가능성은 열어둔 만큼 주도권을 두고 전략 싸움이 치열할 것으로 예상되기 때문이다. 그동안 관심이 컸던 원화 스테이블코인 발행 주체를 은행 중심 컨소시엄으로 제한했지만 비금융회사가 최대 주주로 될 수 있는 여건이 마련되면서 핀테크 기업들은 그나마 다행이란 반응이 나온다. 핀테크 업계 한 관계자는 “그동안 은행 위주의 발행을 예상하고 있었던 만큼 그에 맞춰 준비를 하고 있었다&quot;며 “핀테크 기업이 대주주가 될 수 있는 가능성이 남아 있다는 것은 컨소시엄 내에서 주도권을 쥘 수 있다는 점에서 긍정적인 부분이라고 생각한다&quot;고 말했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 02:54:57 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">권대영 금융위 상임위원 [금융위 제공.재판매 및 DB 금지] (서울=연합뉴스) 오지은 기자 = 금융당국이 지정대리인·위탁테스트 제도 활성화를 위해 금융사와 핀테크의 협업을 촉구하고 나섰다.금융위원회는 21일 마포 프론트원에서 '제1회 금융회사-핀테크 기업 상호만남(Meet-Up) 행사'를 열었다고 밝혔다.지정대리인은 핀테크 기업 등이 금융사의 본질적 업무를 수탁해 금융서비스를 시범 운영하는 제도이다.위탁테스트 제도는 핀테크 기업이 개발한 금융서비스를 금융사에 위탁해 해당 서비스를 시범 운영하기 위해 마련됐다.금융위에 따르면 이들 제도는 핀테크 기업과 금융사 간 협업을 증진하고 혁신적 금융서비스를 개발·운영하는 데 기여했지만 소통 기회가 적어 접근성이 다소 낮은 것으로 파악됐다.이에 이날 행사는 지정대리인·위탁테스트 제도를 활용해 금융사와 협업하고자 하는 핀테크 기업이 금융사 담당자에게 혁신적인 협업 아이디어를 발표하는 형식으로 진행됐다.행사 이후 핀테크 기업과 금융사가 협업을 진행하는 경우 지정대리인 지정 또는 위탁테스트 선정 신청을 할 수 있고, 협업 핀테크 기업에는 연간 최대 1억2천만원을 지원한다고 금융위는 전했다.권대영 금융위 상임위원은 &quot;핀테크가 주도하는 금융분야 디지털 혁신은 거스를 수 없는 흐름&quot;이라며 &quot;금융사와 핀테크 기업 간 경쟁과 협업을 통한 혁신만이 국내 금융산업이 글로벌 경쟁력을 갖출 수 있는 길&quot;이라고 말했다.built@yna.co.kr(끝)</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 22:53:45 GMT</p>
           </div>
         </div>
       </div>
@@ -508,10 +521,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE11SUVjMkUzMkF3LVpuMEl3VU9OYmk2U1FDT1VsM0JrcEkzWW84T0k0TVBrRU5FOC1tUTZ1dEtDZW5QY0JnRHR2Wi0xR1h6cFJla3I5OXJrZ0NXTUJiS2RQdmp6ZV8zWnhMX0ZQMENPWdIBc0FVX3lxTE96R1VEazhoUlYyc2FDbEJmN2Z5LVlzYnVmSkFXdS1wdXVORkNWX3pmT0xubzNnU3p5bDRBcUZGMm9HWTZYS195d2ZIM29XMlpsZ3cybllReGxTOHZlcENYYlNnNExoOS1Rd051WUkyYWRiNzQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">대출 심사에 핀테크 데이터 활용…쇼핑·결제 내역도 평가 대상 - 뉴스웍스</a>
+              <a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlZzhtRlQ4VDRLQXhfM2JOdzQyVTUyZUJRb0xsN3ZYRnlQTHA5UTl4bmRGVTVPX2d5cl9TTE56Y0paMkFLZi0xQjZqMTFkdUlkVTlTX0hPY2VuX2FyNWU1dmxIR0N6dTA?oc=5" target="_blank" style="color:inherit;text-decoration:none;">핀테크 레몬페이먼츠, 자선 골프로 포용금융 실천 - M이코노미뉴스</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">[뉴스웍스=진소영 기자] 금융회사가 핀테크 기업에 대출 심사 업무의 일부를 맡기면서 온라인 쇼핑과 결제 내역 등 기존 금융거래 정보에 포함되지 않았던 데이터도 대출 심사에 활용되고 있다. 지정대리인 제도는 핀테크 기업이 대출 심사와 보험 인수심사 등 금융회사의 본질적 업무 일부를 위탁받아 최대 2년간 시범 운영할 수 있도록 허용하는 제도다. 대출 심사 관련 지정대리인 사례는 저축은행·카드사·캐피탈사 등 제2금융권에서도 찾아볼 수 있다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 02:31:51 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">-박준형·채연·이현이·황재균 등 셀럽 참여… 기부금 전액 소외 이웃에 전달 외국인 전용 결제·교통 통합 선불카드 전문기업 레몬페이먼츠가 자선 골프대회를 주관하며 포용적 금융과 나눔 실천에 나섰다. 레몬페이먼츠는 최근 경기 양평군 양평TPC 골프클럽에서 '저스트 미라클(Just Miracle) 자선 골프대회'를 열었다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 30 Nov 2026 01:51:20 GMT</p>
           </div>
         </div>
       </div>
@@ -526,10 +539,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5pVDdkVTBiWjNoUGNDZ0EyQjl0dWYzNTRFOTlmMk9ESEx0UmVmUENPSXBvRTUtWVVUWEkwUk9kLXFPaVJGZ2FCaVZoX0tZenFXU3VmN0pCelU3N2M2SXgwWUxhVW9WU2FyWExmTEhoUGxBcVg3YnfSAWZBVV95cUxOZ3k4c254eV9XQXRvYXhlUlRqUjV6VXlpclFGMHJPRm9hUnlPUEZOdS1qbExkT2tBdkZ3YS1lRzBhRXdnenY3UlZMTThscERDRGFvVXU2bHZXaHAyTG5PUXc2bE1zNkE?oc=5" target="_blank" style="color:inherit;text-decoration:none;">인젝티브, 코리아 핀테크 위크 참가…디지털 금융 인프라 전략 발표 - 동아일보</a>
+              <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5Icy1IS0hQWmFpYkNTUnU5MTNodE1vSGktYi1wQnlvVlZLTWpWaUtydENyQjEzZGFSVWh0X3FYRW1YZG9RaUxCdmJfLV95U3hMLUlCY19MZnlLTmN2b1g1UGFxUjVzdjA5YnRsbg?oc=5" target="_blank" style="color:inherit;text-decoration:none;">쿠콘, ‘코리아 핀테크 위크 2026’ 참가 ··· 데이터·결제 인프라 수요 확인 - 데이터넷</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(기사 요약 거부) 원문을 직접 확인해주세요.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 07:53:02 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">쿠콘은 최근 싱가포르 핀테크 페스티벌에 이어 이번 행사에서도 데이터 API와 글로벌 페이 사업을 선보이며 국내외 기업에 데이터·결제 인프라의 활용 가치를 알리고 협력 접점을 넓혔다. 현장에서는 비플월렛 앱을 활용해 스테이블코인 기반 QR 결제, ATM 현금 출금 과정 관련 기술을 시연, 스테이블코인과 기존 결제 인프라의 연계 가능성을 보여주는 데 중점을 뒀다. 김종현 쿠콘 대표는 “싱가포르 핀테크 페스티벌에 이어 국내에서도 쿠콘의 데이터·결제 인프라에 대한 수요를 확인할 수 있었다”며 “앞으로도 국내외 기업들이 새로운 비즈니스를 보다 쉽게 구현할 수 있도록 데이터·결제 인프라를 지속 확대해 나가겠다”고 말했다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 30 Nov 2026 01:18:33 GMT</p>
           </div>
         </div>
       </div>
@@ -544,10 +557,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGc29MdDFkc2l1R2llcGlNX2xXYm8wTVRjcEpBTFdhYVBwTkluWUZ6RVc5TVhKUHJxMk93aVk2dEt6UnVrQjc0T05XRV9VRTB2UFNoeTRqRHQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">신기한 핀테크 세상에 78세 할머니도 푹 빠졌습니다. 알쏭달쏭 금융 퀴즈를 풀고 신기술을 직접 체험하다 보면 어느새 미래 금융과 한 뼘 가까워집니다. 금융이 공부가 아닌 놀이가 되는 핀테크 현장에 다녀왔습니다. 특히 관람객들의 눈길을 사로잡은 건 페이사들의 부스 - 쿠키뉴스</a>
+              <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBIdVp1eUtKTnBSd0hXZDRTTkJReVdQRFhnSkNwbnVQemlvQnpUaFlzRXVMelZjb0JPUFVjQWR1N1dPSThKdl95ekNwSjFkN18wRDgwbG93a1c2a0w5dGU1eTVmVTJvNzNrX3BERDFVUmYxdG_SAXdBVV95cUxNRl9oVlEzbUpBM2VxcGdfdHRua3lySkEtOTVlU093STZ2c2tYcE9xVGcwSlJMUW54cGU2WnNNMENfNHVGUnVsRFRpU0JkcmdPa2NQTjAzWTIxVk9XcGpIQTJpSUwwS2k1cDk2WS1wRXJLSS1NaV9nSQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">쿠콘, 핀테크위크서 ‘300개 API·스테이블코인’ 선봬 - 핀포인트뉴스</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(기사 요약 거부) 원문을 직접 확인해주세요.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 00:47:31 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">서울 양재 aT센터에서 열린 ‘코리아 핀테크 위크 2026’에 설치된 쿠콘 부스[사진=쿠콘] 쿠콘은 지난 25일부터 27일까지 서울 양재 aT센터에서 열린 ‘코리아 핀테크 위크 2026’에 참가해 데이터·결제 인프라를 소개했다고 30일 밝혔다. 금융위원회가 주최하고 140여개 기업과 기관이 참여한 이번 행사에서 쿠콘은 API스토어 ‘쿠콘닷넷’에 등록된 데이터, 페이먼트, 글로벌 API 등 300여개 상품을 선보였다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 23:41:45 GMT</p>
           </div>
         </div>
       </div>
@@ -562,28 +575,28 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBCdjNyRVB3c0dlbHZLdUZDa3Ezb0wyRWQ3S0E1SUVoUldIN0FmcnRZMzJPWWxrbzNIeWRacEMxV1J1d3dmWVVIRHFiNVJKOHVJdEFYUUk3YXFETFhqaGNVc0hvLXhIczFSeDVKWg?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[정책 바로보기] 나랏돈 받고도, 핀테크 업체들 혁신서비스 미출시? 사실은 - 정책뉴스 | 뉴스 - 대한민국 정책브리핑</a>
+              <a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pMEpRZHdpcEo4cVRWd3pvc0pEOUo0YkRpeE94dmpxaEEwQWQxdEEwalFHaTNyOXl4aWFkYzU0UWdjdGhzNmpzbUF0cFVLeXhTT2FhR3YtUUk?oc=5" target="_blank" style="color:inherit;text-decoration:none;">가맹점 밖으로 나가는 멕시카나…마트·편의점·핀테크로 사업 영역 확장 - 뷰어스</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">김유영 앵커>Q. 나랏돈 받고도, 핀테크 업체들 혁신서비스 미출시? 사실은정부 지원을 받아 혁신적인 금융서비스를 개발했는데, 62건 중 14건은 현재까지 서비스가 출시되지 않았다는 지적이 나왔습니다.이에 대해 금융위원회는 지원한 예산은 새로운 금융서비스를 개발하고 시장에 내놓기까지 필요한 초기 개발과 검증, 테스트, 보완 과정을 지원하기 위한 이른바 '테스트베드 예산'이라고 밝혔는데요.이 말은 이미 출시된 금융서비스의 운영비는 아니란 말과도 같습니다.따라서 아직 서비스가 출시되지 않았다는 사실만으로 예산 지원이 잘못됐다고 보기는 어려운데요.다만, 서비스 출시를 지나치게 미루는 사례까지 계속 지원할 수는 없겠죠.금융위원회는 혁신금융서비스로 지정된 뒤 정당한 사유 없이 출시를 지연하면, 지정 취소가 가능하도록 관련 근거를 마련하고, 제도의 실효성을 높여나가겠다는 계획입니다.Q.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 22:49:22 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">치킨 프랜차이즈 멕시카나가 가맹점 중심의 판매 구조에서 벗어나 사업 영역을 넓히고 있다. 가정간편식 사업은 기존 가맹점 영업권역에 국한되지 않고 소비자를 확보할 수 있다는 점에서 새로운 판매 경로로 활용되고 있다. 기존 치킨 프랜차이즈 사업에 가정간편식 유통과 디지털 판매 서비스를 결합하는 멕시카나의 사업 다각화가 새로운 매출원 확보로 이어질지 주목된다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 30 Nov 2026 01:54:46 GMT</p>
           </div>
         </div>
       </div>
-      <div class="news-row" data-tag="Fintech">
+      <div class="news-row" data-tag="Digital">
         <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
+          <div style="width:28px;height:28px;border-radius:5px;background:#C68642;display:flex;align-items:center;justify-content:center;font-size:11px;color:#ffffff;font-weight:500;flex-shrink:0;">DIG</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:25</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#F5E6D0;color:#6B3E10;">Digital</span>
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE14eUkwUEhDVVZjb0s4S0pIUWRSOVBfblRhaDBzWnRiZEVrOTNsd0duRVU5TXVhOFBqa2h5VlllZ0ZIb1lZazhDUmpabVMwVjM5aUw1SklrSG9KVmJieG13MmNoZ1A3UmV4a25F?oc=5" target="_blank" style="color:inherit;text-decoration:none;">KB국민은행, 한국핀테크산업협회와 손잡고 핀테크 기업 성장 지원 - 내외통신</a>
+              <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sQjJlb0Y4VmJNX2M2empFUDBDTko1VUFEeGcxeTVyOGwxRm9jc2xmcmNuWEdWemtSdXJKZmlWdjcxMDZJUGNfZFV0VXl5bWFQaVVSa0diNU4xV0hkSmx5Z0xwVHU2MXF00gFsQVVfeXFMUFp0U1l4SC1zX3lqM1JZSXVxWGEyVGQwTWVVX3BwSnJSbl9OY1dUcERTanpFM1pMcWh2XzdwX0E4bnFpRXBxNlJPNEFnOU1tXzlvSlROLTZJN2VadnZ5UFlvbVM5b2tzbzZqLUVh?oc=5" target="_blank" style="color:inherit;text-decoration:none;">외국인 예금 25조원…은행 특화점포 역할 커진다 - 블로터</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">26일 여의도 KB국민은행 신관에서 열린 협약식에 참여한 김종현 한국핀테크산업협장(왼쪽)과 이성희 KB국민은행 자본시장사업그룹 대표(오른쪽)가 기념촬영을 하고 있다. [내외통신]정석철 기자=KB국민은행(은행장 이환주)은 26일 한국핀테크산업협회(회장 김종현 쿠콘 대표, 이하 핀산협)와 '핀테크 기업 성장 및 외환-결제 혁신을 위한 업무협약'을 체결했다. 이성희 KB국민은행 자본시장사업그룹 대표는 &quot;이번 협약은 은행의 금융 인프라와 핀테크 기업의 혁신 역량을 결합한다는 점에서 의미가 있다”며, “앞으로도 핀테크 기업들이 새로운 사업 기회를 발굴하고 글로벌 시장에서 경쟁력을 확보할 수 있도록 금융지원을 확대해 나가겠다”고 말했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 03:45:39 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">은행권의 외국인 특화점포 역할이 확대될 전망이다. 전국 17곳의 일요영업점과 16개 언어를 지원하는 외국인 전용 금융 플랫폼 ‘하나 EZ’를 통해 온오프라인 고객 접점을 넓히고 있다. 국민은행은 외국인 특화점포 8곳을 운영하는 한편 외국인 금융 브랜드 ‘KB Global Star’를 통해 전용 금융상품과 서비스를 제공하고 있다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 07:00:00 GMT</p>
           </div>
         </div>
       </div>
@@ -598,10 +611,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE0weURiNXZ4UDN2ZVdpNGkxNGFNdjh6V2dkazBwRENjdXBiRHZkejBNdHlCQldGVGR6SU1DQVdKMUhMLU42RkVoLS1NVm1EU1JtLW1OalJuQzZ2a3FsRHJfbktQclBHVVAzaHJjTQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">핀테크 기업 성장 지원…KB국민은행, 핀산협과 ‘맞손’ - IT비즈뉴스</a>
+              <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hN2JXY0J6al9DMXJ2Tkw5MzVWdW9YSU52STdIT0dCS1NPTnk2QW9XUGJjQnRwUTlNWkVySnJqV3BMMlROV29HVzUtZFB6S1U2SHQ0XzNzbmFodw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">‘코리아 핀테크 위크’ 개막 - 농민신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">기사의 본문 내용은 이 글자크기로 변경됩니다. (왼쪽부터) 김종현 한국핀테크산업협장, 이성희 KB국민은행 자본시장사업그룹 대표가 협약식에서 기념촬영을 하고 있다. KB국민은행이 한국핀테크산업협회와 핀테크 기업 성장과 외환-결제 혁신을 위한 상호 협력을 골자로 하는 업무협약을 체결했다고 밝혔다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 27 Nov 2026 00:47:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">25일 서울 서초구 aT센터에서 열린 ‘코리아 핀테크 위크 2026’ 개막행사에서 이억원 금융위원장(왼쪽 여섯번째)을 비롯한 주요 참석자들이 박람회 성공을 기원하고 있다. 국내 최대 핀테크 박람회인 코리아 핀테크 위크는 금융사와 핀테크 기업, 국내외 관계기관 등이 참여해 디지털 금융의 발전 방향과 혁신 기술을 공유하는 행사다. 류현주 기자, 금융위원회</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Wed, 25 Nov 2026 08:00:00 GMT</p>
           </div>
         </div>
       </div>
@@ -616,10 +629,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE05aXNDaURmSUp3X3k2UWVTMTlRSVVOX0pFZ3o2TG1QMVJnNndqODl4MDBZUjdzdll3dmF4R2FfWHRET3pWLWtVQl9PSlJrZ1lGQ2lCWDhfemdWNzdUTnZFVkM1Z2VlU0tCd0E?oc=5" target="_blank" style="color:inherit;text-decoration:none;">국민은행, 핀산협과 맞손…혁신 금융 협력 - 비즈월드</a>
+              <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE14VlpYQWJZclZIbU5sZnkwQ1FVOENKQ0dwUm4tbHh3RF9hWUlsSVltbnBOMlVpTWxQRTQ1cy1VcGtwcFNCUGY0THFJdlRfT2ZwYlBGV2VmcXlRbVdnVmJEZlhtazBsYURSNFpxTzktUkY4UnljSkNneVBvelc?oc=5" target="_blank" style="color:inherit;text-decoration:none;">김종현 쿠콘 대표, 데이터 연결로 외국인 결제 확대…아세안 정산 공략 [핀테크 해외 전략 ②] - 한국금융신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">김종현 한국핀테크산업협장(왼쪽)과 이성희 KB국민은행 자본시장사업그룹 대표가 기념촬영을 하고 있다. 국민은행은 지난 26일 서울 여의도 신관에서 핀산협과 핀테크 기업을 위한 성장 지원 협약을 체결했다고 밝혔다. 이성희 대표는 &quot;이번 협약은 은행의 금융 인프라와 핀테크 기업의 혁신 역량을 결합한다는 점에서 의미가 있다”고 말했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 20:53:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">김종현 쿠콘 대표, 데이터 연결로 외국인 결제 확대…아세안 정산 공략 [핀테크 해외 전략 ②] 이미지 확대보기 관광객 지불·현금 인출 수수료 수익…제휴 국가도 늘려 자체 라이선스 확보 뒤 B2B·디지털자산으로 영역 확장</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 15:00:00 GMT</p>
           </div>
         </div>
       </div>
@@ -634,10 +647,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ga1lDSUx1N3RDNGxkbG1kNWRaVzFtQk96V21udXRBVlZMUXRlQWQ4S0N4M3ZaM1FrdVpDa2NxM1FiMzNnVHFJYXhxSnR1LTdFSkhYQW9wU094TUtub0lhUWx2bXZvcHNx?oc=5" target="_blank" style="color:inherit;text-decoration:none;">핀산협-KB국민은행, 핀테크 기업 외환·결제 지원 협력…동반성장 기반 마련 - 테크월드</a>
+              <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WYjBabDRtTmFEcHFyQ3A3SUdNOXRSWkVUbkQwU2R4TUllSnBMb09GTERQWjM0Z3RGcjVyUHY2bFNESVJCTkFIdFZtYXpyUUU?oc=5" target="_blank" style="color:inherit;text-decoration:none;">토스뱅크, 3분기 누적 순이익 992억 ‘역대 최고’…전년비 21.8% 증가 - 와우테일</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">[테크월드=김혜진 기자] 한국핀테크산업협회(핀산협)이 KB국민은행과 함께 국내 핀테크 기업의 해외 진출을 위한 금융서비스 지원에 나선다. 해외송금과 국경 간 지급결제 수요가 증가하는 가운데 은행의 외환·결제 인프라를 활용해 핀테크 기업의 금융서비스 이용 편의 및 사업 경쟁력을 높일 수 있도록 지원한다는 계획이다. 핀산협이 KB국민은행과 ‘핀테크 기업 성장 및 외환·결제 혁신을 위한 업무협약(MOU)’을 체결했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 26 Nov 2026 07:20:42 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">3분기 말 기준 수신 잔액은 28조 6,831억 원, 여신 잔액은 15조 8,979억 원으로, 안정적인 자산 성장을 바탕으로 수익 규모를 점차 키우고 있다. 토스뱅크는 보증부 대출 중심으로 여신 포트폴리오를 다각화하고, 조달 효율화와 수신 상품 경쟁력 강화를 바탕으로 자산 건전성과 이익 창출의 안정성을 함께 높이고 있다고 밝혔다. 토스뱅크는 수수료 면제 기조와 고객 혜택을 그대로 유지하면서도, 고객 이용 활성화에 따라 플랫폼·결제·자산관리 부문의 서비스 경쟁력이 강화돼 실질적인 수익 개선으로 이어졌다고 설명했다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 30 Nov 2026 02:35:56 GMT</p>
           </div>
         </div>
       </div>
@@ -649,13 +662,13 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:29</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 2</span>
+              <span style="font-size:11px;color:#888;">⭐ 0</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hN2JXY0J6al9DMXJ2Tkw5MzVWdW9YSU52STdIT0dCS1NPTnk2QW9XUGJjQnRwUTlNWkVySnJqV3BMMlROV29HVzUtZFB6S1U2SHQ0XzNzbmFodw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">‘코리아 핀테크 위크’ 개막 - 농민신문</a>
+              <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ucktVRmVLRFdJcTdYWXNOaGVkTXJTclhUM0tTekpLd1lwUWZjWmxyMTdVOWJxNEVXTFNxRkdFVHZCT0UxeERMSUJDbldOUEVLcGQ5WlkwcFA4U0RNT0tkaldOMW54UQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">스테이블코인 제도화 윤곽에…결제·지갑 동맹 잇따라 - 뉴스1</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">25일 서울 서초구 aT센터에서 열린 ‘코리아 핀테크 위크 2026’ 개막행사에서 이억원 금융위원장(왼쪽 여섯번째)을 비롯한 주요 참석자들이 박람회 성공을 기원하고 있다. 국내 최대 핀테크 박람회인 코리아 핀테크 위크는 금융사와 핀테크 기업, 국내외 관계기관 등이 참여해 디지털 금융의 발전 방향과 혁신 기술을 공유하는 행사다. 류현주 기자, 금융위원회</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Wed, 25 Nov 2026 08:00:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(기사 요약 거부) 원문을 직접 확인해주세요.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 29 Nov 2026 21:10:00 GMT</p>
           </div>
         </div>
       </div>
