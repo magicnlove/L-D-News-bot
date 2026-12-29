@@ -62,7 +62,7 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
     
         <div class="sidebar-item" id="tab-AI" onclick="filterTag('AI', this); closeSidebar();">
           <span style="width:8px;height:8px;border-radius:50%;background:#FFD166;flex-shrink:0;display:inline-block;"></span> ai
-          <span style="margin-left:auto;background:#FFD166;color:#5C3A00;font-size:10px;padding:1px 7px;border-radius:10px;font-weight:500;">11</span>
+          <span style="margin-left:auto;background:#FFD166;color:#5C3A00;font-size:10px;padding:1px 7px;border-radius:10px;font-weight:500;">9</span>
         </div>
         <div class="sidebar-item" id="tab-Digital" onclick="filterTag('Digital', this); closeSidebar();">
           <span style="width:8px;height:8px;border-radius:50%;background:#C68642;flex-shrink:0;display:inline-block;"></span> digital
@@ -70,7 +70,7 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
         </div>
         <div class="sidebar-item" id="tab-Fintech" onclick="filterTag('Fintech', this); closeSidebar();">
           <span style="width:8px;height:8px;border-radius:50%;background:#FFBFA0;flex-shrink:0;display:inline-block;"></span> fintech
-          <span style="margin-left:auto;background:#FFBFA0;color:#6B2200;font-size:10px;padding:1px 7px;border-radius:10px;font-weight:500;">16</span>
+          <span style="margin-left:auto;background:#FFBFA0;color:#6B2200;font-size:10px;padding:1px 7px;border-radius:10px;font-weight:500;">18</span>
         </div>
 
     <div style="margin:10px 12px;border-top:0.5px solid rgba(0,0,0,0.12);"></div>
@@ -83,7 +83,7 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           <p style="font-size:10px;color:#FFD9BC;margin:2px 0 0;">전체</p>
         </div>
         <div class="stat-card" style="background:rgba(255,255,255,0.15);border:0.5px solid rgba(255,255,255,0.25);" onclick="filterTag('AI', document.getElementById('tab-AI')); closeSidebar();">
-          <p style="font-size:18px;font-weight:500;margin:0;color:#FFD166;">11</p>
+          <p style="font-size:18px;font-weight:500;margin:0;color:#FFD166;">9</p>
           <p style="font-size:10px;color:#FFD9BC;margin:2px 0 0;">AI</p>
         </div>
         <div class="stat-card" style="background:rgba(255,255,255,0.15);border:0.5px solid rgba(255,255,255,0.25);" onclick="filterTag('Digital', document.getElementById('tab-Digital')); closeSidebar();">
@@ -91,7 +91,7 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           <p style="font-size:10px;color:#FFD9BC;margin:2px 0 0;">Digital</p>
         </div>
         <div class="stat-card" style="background:rgba(255,255,255,0.15);border:0.5px solid rgba(255,255,255,0.25);" onclick="filterTag('Fintech', document.getElementById('tab-Fintech')); closeSidebar();">
-          <p style="font-size:18px;font-weight:500;margin:0;color:#FFBFA0;">16</p>
+          <p style="font-size:18px;font-weight:500;margin:0;color:#FFBFA0;">18</p>
           <p style="font-size:10px;color:#FFD9BC;margin:2px 0 0;">Fintech</p>
         </div>
     </div>
@@ -100,9 +100,9 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
       
         <div style="display:flex;justify-content:space-between;margin-bottom:3px;">
           <span style="font-size:11px;color:#FFD9BC;">AI</span>
-          <span style="font-size:11px;color:#fff;font-weight:500;">37%</span>
+          <span style="font-size:11px;color:#fff;font-weight:500;">30%</span>
         </div>
-        <div class="stat-bar-bg"><div class="stat-bar" style="width:37%;background:#FFD166;"></div></div>
+        <div class="stat-bar-bg"><div class="stat-bar" style="width:30%;background:#FFD166;"></div></div>
         <div style="display:flex;justify-content:space-between;margin-bottom:3px;">
           <span style="font-size:11px;color:#FFD9BC;">Digital</span>
           <span style="font-size:11px;color:#fff;font-weight:500;">10%</span>
@@ -110,9 +110,9 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
         <div class="stat-bar-bg"><div class="stat-bar" style="width:10%;background:#C68642;"></div></div>
         <div style="display:flex;justify-content:space-between;margin-bottom:3px;">
           <span style="font-size:11px;color:#FFD9BC;">Fintech</span>
-          <span style="font-size:11px;color:#fff;font-weight:500;">53%</span>
+          <span style="font-size:11px;color:#fff;font-weight:500;">60%</span>
         </div>
-        <div class="stat-bar-bg"><div class="stat-bar" style="width:53%;background:#FFBFA0;"></div></div>
+        <div class="stat-bar-bg"><div class="stat-bar" style="width:60%;background:#FFBFA0;"></div></div>
     </div>
   </div>
 </div>
@@ -132,21 +132,21 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
   </div>
   <div id="news-list" style="flex:1;overflow-y:auto;">
     
-      <div class="news-row" data-tag="AI">
+      <div class="news-row" data-tag="Fintech">
         <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:00</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
               <span style="font-size:11px;color:#888;">⭐ 12</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5CeGNRbDQxd3RuNExSNVB6VEVnYjBQZE5LaXAtZkttM2VGRTBZSW1FZll4YW1CN3RoQUtyNHpVLWFPYUh5NzA2TUEwT1F2c1M5eTRDM3NtZ3VkcFBTMXlRUE9aRk9TaU9rMEpJ0gFvQVVfeXFMUHJobUlpMVh2eGVBdjlSNmF6OG04clgwMlZXemo4ZFFHU21mS3N6SVlMUzRVSTdZVy1HcXBZbkFyaVJCUjdHZVhfU0hUMnhuc1hka2VMenZnZm52UmVyLVFFMTczRW4xZmpzeUlQeGNv?oc=5" target="_blank" style="color:inherit;text-decoration:none;">“분석·추천 넘어 송금·결제까지”… 금융권 AI 에이전트 확산 - 한국보험신문</a>
+              <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE0teXNnWnZnaHo4YUhFRERMRUVUZldmZUFXSHdCSl82MGdwVkhSbGlaUnlLY2lCdVpaeGN1b0pLOWVyZ2hHdkZIMG85S0VnVDZOcEw4dUdpVW1UQVh4ZW1FUFF4Ri01alhLVnpPUEdzcE90Rnc?oc=5" target="_blank" style="color:inherit;text-decoration:none;">네이버 합병 지연에 카카오페이·NHN KCP도 주목…핀테크 판도 바뀌나 - 핀포인트뉴스</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">이용자는 뮤즈가 추천한 상품을 국내 카카오페이 가맹점에서 구매할 때 주문 내역을 확인하고 직접 결제를 승인·인증하면 된다. 삼성금융네트웍스(삼성생명·화재·카드·증권·자산운용)는 지난달 25일 코리아 핀테크 위크 2026에서 모니모 AI 에이전트를 시연하며 보험 보장 내역 조회와 보험료 납입, 카드 소비 분석, 계좌 조회 및 송금 기능을 선보였다. 고객이 평소 쓰는 말로 요청하면 소비 분석부터 송금까지 한 대화창에서 처리할 수 있도록 설계했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 27 Dec 2026 15:00:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">네이버의 플랫폼 사업과 두나무의 가상자산 거래 사업이 결합하면 금융·디지털자산 시장에서 상당한 사업적 시너지를 기대할 수 있지만, 동시에 시장 지배력과 경쟁 제한 여부에 대한 심사도 불가피하다. 특히 합병 이후 금융 관련 규제와 지배구조 문제가 예상보다 복잡해질 경우 당초 기대했던 사업 시너지의 실현 시점도 늦어질 가능성이 있다. 가상자산 시장은 글로벌 규제 환경과 거래대금, 비트코인 등 주요 디지털자산 가격에 민감하게 반응한다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 07:16:40 GMT</p>
           </div>
         </div>
       </div>
@@ -158,77 +158,41 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:01</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 11</span>
+              <span style="font-size:11px;color:#888;">⭐ 9</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE95WlZtQkJmcVFIemFzcU5qQk5IMlQ3Ul8yS3p5d0kyQmZmdGZiaS1Oc2xZMXRMWEFBajBzSFdJUDRoYUhuclc0ZXYwd09Rdw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">카카오뱅크, AI·핀테크 스타트업 육성에 15억원 기부 - 전자신문</a>
+              <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOa0Y0aThwSlAzWEQtMTJSNzUwMi1VVXk3cnpYbC1fbG9pdm9hQlJqclZ5T016NEZJOEpDZUk5NFFwSUJnNS1EOG50UTVNUHliaEREV1Y5ZHVjYjgzMXhUeFJqN0xpc1FZ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">삼성물산 스마트빌딩 플랫폼 ‘바인드’, 토스페이먼츠와 손잡고 공간-핀테크 서비스 선보여 - 부동산신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">카카오뱅크가 인공지능(AI)·핀테크 스타트업 육성을 위해 한국핀테크지원센터에 15억원을 기부했다. 카카오뱅크는 지난 10일 서울 마포구 SVC 서울에서 한국핀테크지원센터와 함께 '2026년 핀넥트 통합 성과공유회'를 열었다. 국내외 투자 유치와 해외 진출을 지원하는 '핀넥트 데모데이'에는 총 84개 기업이 참여했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 11 Dec 2026 08:00:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;"><판교 오피스에 적용된 삼성물산 스마트빌딩 플랫폼 바인드 활용 모습> 삼성물산은 피지컬 AI 전문기업 ‘뉴로메카’의 판교 오피스(경기도 성남시 소재)에 공간-핀테크 융합 서비스를 첫 적용하고 피지컬 AI 기반 서비스와 결제 기능의 연계를 추진한다. ‘바인드’는 출입과 공간 예약, 방문객 안내 등 빌딩에서 필요한 서비스를 하나의 앱으로 이용할 수 있도록 지원하는 플랫폼이다. 이번 협력을 계기로 바인드 이용 기업의 관리자는 앱에서 토스페이를 통해 구독료와 전기·수도요금 등 각종 공과금을 결제할 수 있다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 07:42:47 GMT</p>
           </div>
         </div>
       </div>
-      <div class="news-row" data-tag="AI">
+      <div class="news-row" data-tag="Fintech">
         <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:02</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 10</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:11px;color:#888;">⭐ 7</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QeEhjTG92M0tMQnNBWEE0dXBCTm1GVmpXWG9LRkkydWxzYS1LS0pJT3Q0amM0VTB6bmVvc0pUcC0wZEhZOEMtMnFWejJtQzlpMXhyaU1hR1pSUHM?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[PRNewswire] ADFW의 핀테크 아부다비, 금융 혁신의 차세대 지평 모색 - 연합뉴스</a>
+              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5hdVUxZmFSMVFiZ2JRVmdEQnR4MzRjTmc4Y2tISTk4MnRXLTFGeklQSjdSeGhiZDlDMDJWQWFSMFlvOVNoLTJXQ0k4ODYzX1NPUHYyQ2ZpX2x4TWdLWjktZmlRVHBRRVBuQVNV?oc=5" target="_blank" style="color:inherit;text-decoration:none;">삼성물산 건설부문, 스마트빌딩에 핀테크 접목…출입·예약 넘어 결제까지 한 번에 - 전문건설신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">이날 주요 행사인 핀테크 아부다비(Fintech Abu Dhabi)와 AI 아부다비(AI Abu Dhabi)에서는 인공지능(AI), 디지털 자산, 금융 보안과 함께 세계 금융의 판도를 바꾸는 요인들을 살펴봤다. 핀테크 아부다비: 금융 혁신의 10년 이날 분과 행사에는 업계 지도자와 혁신가, 규제 당국자들이 모여 금융 리스크와 기업가 정신, 디지털 자산, 규제 협력을 논의했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 11 Dec 2026 08:00:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">사진:삼성물산 건설부문 오피스 빌딩 관리 플랫폼이 단순 출입·공간 예약 도구를 넘어 결제와 상권 연계를 아우르는 핀테크 허브로 진화하고 있다. 삼성물산 건설부문은 토스페이먼츠와 협력해 자체 스마트빌딩 플랫폼 '바인드'에 결제 기능을 더하고, 공간과 핀테크를 결합한 서비스 개발에 나선다고 23일 밝혔다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 29 Dec 2026 01:03:00 GMT</p>
           </div>
         </div>
       </div>
-      <div class="news-row" data-tag="AI">
+      <div class="news-row" data-tag="Fintech">
         <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:03</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 9</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ud2ExSUhxTFB3amJYX3Ywenh1YnFkdUV3MXJfLTVRQ1ZPaEpPVmp2U0R6YTNxeUx0M3ZNOE1vVHFrX0NrbFVtV1ByRmFaaFVjVHZ3TFpGSkFENER4ZUROdzFwTDJRZw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">12월 26일 카카오뱅크 AI 퀴즈 점심 정답 ‘핀테크’ - 비건뉴스</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">26일 카카오뱅크 AI 이모지 퀴즈 낮 12시 회차의 정답은 ‘핀테크’다. 핀테크(FinTech)는 금융(Finance)과 기술(Technology)을 결합한 용어다. 스마트폰을 통한 송금과 간편결제 등 정보기술을 활용한 금융 서비스가 대표적인 사례다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sat, 26 Dec 2026 04:05:42 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Fintech">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:04</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 9</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNbzY5S0NBd18wb1hudldLRlJYVVlVY3pMc2poMDFxVXMzNXdfa1dMUUpBY3c0eUpNaV9uTERqWUhael9jaFpPRWs4am9mODZ1NFlzRGRpQXBJOW94VzBvMnRhaUFwT3BKN0RfbFRoNXJrMDJkdFdRTElxd1NkLWl4aWFrUUhCUQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">글로벌 금융 인프라와 핀테크 플랫폼의 제왕 - 나스닥(NDAQ) - 네이버 프리미엄콘텐츠</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">세계 최초 전자식 증권거래소 출범과 빅테크 상장 메카 구축: 1971년 세계 최초의 전자식 장외주식시장으로 출범한 이래 애플, 마이크로소프트, 엔비디아 등 글로벌 빅테크 기업들의 핵심 상장 플랫폼으로 자리 잡았습니다. 단순 거래 중개 수수료를 넘어 나스닥 100(Nasdaq-100) 등 글로벌 대표 주가지수 라이선스 사업을 정착시키며 자본시장의 단단한 주춧돌을 세웠습니다. 거래량 변동성 한계 극복을 위한 소프트웨어·데이터 중심의 사업 재편: 주식 시장의 거래대금과 기업공개(IPO) 시황에 따라 실적이 출렁이는 전통 거래소 비즈니스의 한계를 넘기 위해, 아데나 프리드먼 CEO 체제 아래 예측 가능한 연간 반복 매출(ARR) 기반의 데이터·분석·시장 기술 기업으로 체질을 전면 개편했습니다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Wed, 09 Dec 2026 08:00:00 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Fintech">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:05</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
               <span style="font-size:11px;color:#888;">⭐ 7</span>
             </div>
@@ -246,97 +210,61 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:06</span>
+              <span style="font-size:11px;color:#888;">오전 9:04</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 7</span>
+              <span style="font-size:11px;color:#888;">⭐ 6</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5ZFRBWmpMYTl6ZHJiUUM2MXlwcEhIdVNCZE1mNlVNelJCZFFqNWZmdzJVLTVqZTFjNGNyQ2I2eUlUd05kcHBDZjFsVGc3UQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">한국핀테크지원센터, 카카오뱅크와 함께 '2026년 핀넥트 통합 성과공유회' 개최 - 전자신문</a>
+              <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE00MHlRX3otNXR1N0RNUl9oYkRibkU2WGVDb1dfUF80MGxiS1lrb3R3N0J3d0pQWjZobGZYWHhFR3ltVGc3WXFzcW1TV0ZSd0V4SEZsTkd5NjFfN0ZZVWZtbm16OWNKOEJi?oc=5" target="_blank" style="color:inherit;text-decoration:none;">'코리아 핀테크 위크 2026' 1만3천명 찾았다 - 매일경제TV</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">한국핀테크지원센터(이사장 김건)는 카카오뱅크(대표이사 윤호영, Daniel)와 함께 10일 서울 마포구 SVC 서울에서 '2026년 핀넥트 통합 성과공유회'를 진행했다고 밝혔다. '핀넥트'는 AI 관련 혁신 아이디어 및 스타트업 발굴을 목표로 하는 사회공헌 프로젝트로, 한국핀테크지원센터가 카카오뱅크와 함께 2023년부터 운영해오고 있다. 'AI가 보는 금융, 핀테크가 닿는 일상'을 주제로 진행된 이번 성과공유회에서는 '핀넥트 챌린지', '핀넥트 이노베이션 스쿨', '핀넥트 데모데이'에 참여한 기업들이 모여 지난 4년간의 성과를 소개했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 11 Dec 2026 08:00:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">코리아 핀테크 위크 / 사진=연합뉴스 국내외 핀테크 기업과 금융회사, 유관기관이 한자리에 모이는 '코리아 핀테크 위크 2026'이 역대 최대 규모로 열린 가운데 1만3천명이 넘는 관람객이 방문한 것으로 집계됐습니다.금융위원회 집계에 따르면 지난달 25∼27일 서울 양재 aT센터에서 열린 박람회의 관람객 수는 총 1만3,015명으로 집계됐습니다.이들 가운데 976명을 대상으로 실시한 설문조사에 따르면 91%가 향후 박람회를 재방문할 의사가 있다고 응답했습니다.올해로 8번째를 맞은 코리아 핀테크 위크는 '다음 금융은 이미 시작됐다'(Beyond Finance, Into the Future)를 주제로 인공지능(AI), 블록체인 등 신기술이 이끌 금융의 변화상을 예측하는 데 초점을 뒀습니다.총 114개 전시 부스에 134개 기업·기관이 참여했으며, 120여명의 국내외 연사가 참여하는 36개의 프로그램이 열리는 등 운영 규모 면에서 역대 최대였습니다. [ 김용갑 기자 / gap@mk.co.kr ][ⓒ 매일경제TV & mktv.co.kr, 무단전재 및 재배포 금지 ]</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 06:05:00 GMT</p>
           </div>
         </div>
       </div>
       <div class="news-row" data-tag="AI">
         <div style="display:flex;gap:10px;">
           <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:05</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
+              <span style="font-size:11px;color:#888;">⭐ 6</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pZ0wycElLUllWeHdwZnZhQ25NOGxiU3VqZC1iMF9NeGRjNWFHZmtFX3ItcnEtX3dIcElqaWN4NkpvVVcxbE12cXJJX1QyUWIwcVE?oc=5" target="_blank" style="color:inherit;text-decoration:none;">'코리아 핀테크 위크' 역대 최대 규모…1만3천명 찾았다 - 매일경제 마켓</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">코리아 핀테크 위크 부스 돌아보는 참가자들 (서울=연합뉴스) 박동주 기자 = 25일 서울 서초구 aT센터에서 열린 '코리아 핀테크 위크 2026'에서 참가자들이 부스를 돌아보고 있다.2026.11.25 pdj6635@yna.co.kr (서울=연합뉴스) 배영경 기자 = 국내외 핀테크 기업과 금융회사, 유관기관이 한자리에 모이는 '코리아 핀테크 위크 2026'이 역대 최대 규모로 열린 가운데 1만3천명이 넘는 관람객이 방문한 것으로 집계됐다.28일 금융위원회 집계에 따르면 지난달 25∼27일 서울 양재 aT센터에서 열린 박람회의 관람객 수는 총 1만3천15명으로 집계됐다.이들 중 976명을 대상으로 실시한 설문조사에 따르면 91%가 향후 박람회를 재방문할 의사가 있다고 응답했다.올해로 8번째를 맞은 코리아 핀테크 위크는 '다음 금융은 이미 시작됐다'(Beyond Finance, Into the Future)를 주제로 인공지능(AI), 블록체인 등 신기술이 이끌 금융의 변화상을 예측하는 데 초점을 뒀다.총 114개 전시 부스에 134개 기업·기관이 참여했으며, 120여명의 국내외 연사가 참여하는 36개의 프로그램이 열리는 등 운영 규모 면에서 역대 최대였다.금융위는 &quot;올해 박람회는 AI 발전 등으로 기술과 금융의 융합이 본격화되는 시기에 금융 미래상을 조망해 다가올 금융의 변화를 체감토록 했다&quot;며 &quot;올해 수렴된 참가자들의 의견·수요는 내년 박람회와 향후 핀테크 산업 및 디지털금융 정책을 수립하는 데 폭넓게 반영해나갈 것&quot;이라고 밝혔다.ykbae@yna.co.kr (끝)</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 03:00:21 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="AI">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:06</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
+              <span style="font-size:11px;color:#888;">⭐ 6</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFA3TEZhRXhKMmJZbHRwclZDYTBfeWc4OGp5UFJxaHl3Nm9YRDY4UXVHbDctUHB2OTd1NGpCa2V0Tm0zTnRsNVVOZ1FPZmR6OGRhX2ZoVk5uLVl5NWpJVmttd0psMUd1Tk94WVhIaA?oc=5" target="_blank" style="color:inherit;text-decoration:none;">핀테크 지원사업 850여 개 한 곳에…AI가 맞춤형 추천 - 대한민국 정책브리핑</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">핀테크 기업과 예비 창업자가 정부·공공기관·민간의 850여 개 지원사업 가운데 자신에게 맞는 사업을 인공지능(AI) 추천으로 한 번에 찾을 수 있게 된다. 서울 종로구 정부서울청사 내 금융위원회 모습. 핀테크 기업 및 예비 창업자가 여러 기관의 지원사업을 일일이 비교·검색해야 하는 부담을 줄이고, 필요한 지원사업을 보다 쉽게 찾을 수 있도록 AI기반 추천 서비스도 지원한다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 19 Nov 2026 08:00:00 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="Fintech">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:07</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 6</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtVmduU1FKTm9FVzFPSTlDdlJSRENSQzBtOU80c2Z3djh5VUZMNk82LVVINHZzUlQwSWJfZXRMVUJ6dkhyOEFWeFktSWhKQQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">유엔넷, AI 기반 자산관리 서비스 '핀트' 핵심 DB 인프라 전면 고도화 - 전자신문</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">유엔넷은 AI 기반 자산관리 서비스 '핀트(fint)'의 핵심 데이터베이스(DB) 인프라 고도화 프로젝트를 성공적으로 완료했다고 28일 밝혔다. 핀트는 AI와 고도화된 금융투자 기술을 기반으로 개인화 자산관리 솔루션을 제공하는 핀테크기업 디셈버앤컴퍼니가 운영하는 업계 1위 로보어드바이저 서비스다. 이번 프로젝트는 '핀트'의 대고객 서비스를 지원하는 핵심 DB 서버를 대상으로 진행됐다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 00:42:10 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="AI">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:08</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 6</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaeEhxODNaY28xMmpYaEJJbHl3MmZ4N0U0bzlXUjItWGR6Z1gwOU10TzdreVZqUUZUcnJKbzVSUUpQb2JhdXRXc1RpWmhCZw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">한국핀테크산업협회, 이철원 어피닛 대표 신임 이사 선임 - 전자신문</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">한국핀테크산업협회가 정기이사회를 열고 이철원 어피닛 대표를 신임 이사로 선임했다. 이 대표는 인도에서 쌓은 인공지능(AI) 금융 기술과 사업 경험을 바탕으로 국내 핀테크 기업의 해외 진출과 글로벌 네트워크 확대를 지원한다. 현지 금융시장 정보를 공유하고 협회 회원사와 인도 금융회사 간 협력 기회를 발굴할 계획이다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 22 Dec 2026 05:32:29 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="AI">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:09</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 6</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE0taXVVRjFPeXF1RDJkYW9HYXU0TERkRy1RN2xXNXNyVnhJMVFOOGE2dkw2a2FCcGk3S0VSdlBPeENhQXdFVGp4LWYtcWk4dw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">해빗팩토리, 핀테크 기업 중 유일하게 '예비유니콘' 선정 - 전자신문</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">해빗팩토리가 중소벤처기업부와 기술보증기금이 주관하는 '예비유니콘'에 핀테크 기업 중 유일하게 선정됐다. 인공지능(AI) 기반 금융서비스의 글로벌 시장 확장 가능성을 인정받았다. 해빗팩토리는 이번 예비유니콘 선정을 계기로 해외 사업을 확대하는 한편 카드 소비 최적화 서비스 출시와 기업간거래(B2B) 사업 영역 확장에도 속도를 낼 계획이다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Wed, 23 Dec 2026 02:54:22 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Fintech">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:10</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 6</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE85bU5jUkJNcFQyTFBPSDRuQ0FPMmRCeVdtVDV5OU1meFBQd01vRjFHU2h2SWZHaThxUG56WW1oWGVmYkRGa0VnMWV4ZEwydw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[정유신의 핀테크스토리]중소기업 매출채권에도 조각 투자한다 - 전자신문</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">예컨대 중소기업이 3개월 뒤 받을 1억 원의 매출채권을 증권화해 9800만 원에 현금화한다고 하자. 최근 우리나라에서도 중요한 변화가 진행되고 있다. 이는 개별 규모가 작아 증권화하기 어려웠던 중소기업의 매출채권을 묶어 금융상품으로 개발할 수 있다는 점에서 의미가 크다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 13 Dec 2026 08:00:00 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Fintech">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:11</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
               <span style="font-size:11px;color:#888;">⭐ 5</span>
             </div>
@@ -354,15 +282,33 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:12</span>
+              <span style="font-size:11px;color:#888;">오전 9:08</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pM2pfX2V1R04yVWdsMUxUWHp4RG9vYVlLY2ZCTlJJaEZyZXVSNExoTUpxLWZpMUs2UWMweG5iTmtXNk5WaFVMWHhkeklkWnNWV0ZfMQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">핀테크 실증 데이터 늘린다…제공기업 13곳으로 확대 - 이투데이</a>
+              <a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OV3RpRXh3WlRGSGVnQWlna0RzS2Y0U2lINTRZVktiWXM3aE1vY0J6LXE5UENXVzF2VVltVWkzUVQyMzRmMVlVVXRfNHZlQUR4d3NuLQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">AI 결제·디지털자산 한자리에…코리아 핀테크 위크 1만3000명 찾아 - 이투데이</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">22일 D-테스트베드 우수팀 시상·간담회 개최 예산 10% 이상 늘리고 AI 개발도구도 지원 핀테크 스타트업이 사업 아이디어를 검증할 때 쓸 수 있는 금융·비금융 데이터가 내년부터 늘어난다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 22 Dec 2026 05:00:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">핀테크 아이디어 공모전 참가팀 작년 2.4배…대상은 ‘어쎈드’ 금융위원회는 지난달 25~27일 서울 서초구 양재 aT센터에서 열린 제8회 코리아 핀테크 위크 2026에 총 1만3015명이 방문했다고 28일 밝혔다. 지난해 관람객 1만2692명보다 323명(2.5%) 늘었다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 03:00:00 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="AI">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:09</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
+              <span style="font-size:11px;color:#888;">⭐ 4</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE5NX3F2TnBGS0UzNS1VT0FKT3FFTE9kVVNKSXBIVGYzSjFjZjdtUThPdlRqdVFLMmNjR3JydGNFRDdJdHRsakpwSlRkWlZ2emJWTXVuTlNjX0VINml2TDVqUDlFdDQ5V1ZabzlaVlNSRDVMVk0?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[핀테크핫이슈] 해킹 혼란 속 AI 전환 가속...금융기관 지방이전 후폭풍 - 디지털투데이</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">AI 기반 사이버 공격이 고도화하면서 금융회사들도 새로운 보안 대응 전략을 모색하고 있다. ⦁ KB금융, 오픈AI 사이버 보안 특화 모델 도입…취약점 탐지·검증 강화 ⦁ KB금융, AI·디지털 기능조직 사업조직으로 전환…디지털자산 전담조직 신설</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 22:30:00 GMT</p>
           </div>
         </div>
       </div>
@@ -372,15 +318,69 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:13</span>
+              <span style="font-size:11px;color:#888;">오전 9:10</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMipAJBVV95cUxNenY2M2F3MWNxY3RLSmFGd0VqeEpNUDlaYk1vRUwyTW5MdW5sRWFxT0s4TDZhMl9vUnVQdVFlR0xoLXlfNGxmcjd2SVM1TjRKZ3RKdnMtaXprbG9iYng1SzM1dE1pSXVoLTJxVC1xY0NyV2VJdWVPR1pkQnQxUWVnOGtoQXlsakh2MTctZTBiVWxjOExfRkdUdzJxQ1ltWFhLS3IxcnI5ejVtQ3dGS3pYM0N1R20tc1NrX3dVZHNFbXpNVnRwQjdMd1JIN1FBbTRDNVI0S1VKc3FUZktBdFhncmM0YTNKTHhpYy1KbkVLUFEzMGNFR3JKYVNzc1hZUjdPWHJERnlUckVOUjhpUFlNbklNQk9NNVBmZkFXT1ZfSzhPOFZJ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">Revolut·Monzo, 영국 은행 사기 민원의 상당 부분 차지 - IDNFinancials</a>
+              <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uTmE3V0JWMFc1THdBN2w5aWRJWGpUY2lWaFdzOVZOaWNIOFFxS3Ztc2ZwQzhmeGZjQklGWWhPNnFFdno0akU2d2V4cm40bm5HUzkyaVpJQ09MY3BvTXpfLUlFRXdaZw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">서울핀테크랩 입주기업 크로스허브, 2026년 우수기업 선정 - 벤처타임즈</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">자카르타 — 영국의 대표적인 두 핀테크(fintech) 기업인 Revolut와 Monzo가 2026년 9월까지 12개월 동안 Financial Ombudsman Service(FOS)에 접수된 은행 사기 민원 총건수의 거의 26%를 차지했다. The Irish Times의 보도를 인용해 토요일(26/12) 전해진 이 수치는 두 기업이 금융 범죄 예방과 보안 시스템을 강화하려는 노력 속에서 나타났다. 정보공개 요청(Freedom of Information Act)을 통해 확보한 데이터에 따르면, Revolut는 사기 민원 5,590건을 기록해 영국 전체 금융기관 가운데 가장 많았다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 02:00:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">우리은행과 공동사업을 통해 외국인 관광객 및 유학생 대상 ‘Travel Pass’ 출시 서울핀테크랩 입주기업 2026년 우수기업 선정됐다 (제공: 크로스허브) 이번 수상은 서울핀테크랩의 기업 육성 정책과 혁신기업의 기술 경쟁력이 결합해 국내 금융산업의 혁신을 넘어 글로벌 시장 진출로 이어지는 성장 사례라는 점에서 의미가 있다.김재설 크로스허브 대표는 “이번 표창은 구성원 모두가 함께 노력해 얻은 뜻깊은 성과”라며 “앞으로도 서울의 디지털금융 산업 발전에 보탬이 되는 기업으로 성장해 나가겠다”고 말했다.서울핀테크랩은 앞으로도 유망 핀테크 기업의 기술 혁신과 금융기관 협업, 투자 유치 및 해외 시장 진출을 지원하며 서울이 세계적인 디지털금융 중심도시로 성장할 수 있는 핀테크 산업 생태계 조성에 힘쓸 계획이다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 00:00:00 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="AI">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:11</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
+              <span style="font-size:11px;color:#888;">⭐ 4</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVMzlNOFBuQzdpZlNldjNjWWh1eFRReWEwTE1CRW90LWFjUUl0OGlGR2F2X3NSUlM0ZlU0dmM1cG8wZllFdmJ6UFJPdWRMT0hTMTZBdUpoWnJscU10RlZyYk9JMldLUdIBakFVX3lxTE56ck1IZDlKU05zeDdocW9jdFNWNl9UOUFZTkw2TGtNV1JXZTV2SXA0SGhzck92WVZEVmlGblhpQndkZlhVMjZOZXo5QlE4MTUyNDlxRk1wZUNnVDRsdjI5ODdXUGdWYlZnWVE?oc=5" target="_blank" style="color:inherit;text-decoration:none;">장현국의 원체인, 게임 넘어 금융으로…헥토그룹 손잡고 스테이블코인 생태계 키운다 - 테크M</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">글로벌 게임사와 블록체인 인프라 기업에 이어 결제·정산 분야의 전문성을 갖춘 헥토그룹까지 원체인 네트워크 운영에 참여하면서 게임과 디지털자산 금융을 연결하는 사업 기반을 강화하고 있다. 지난 22일에는 홍콩·싱가포르·두바이에서 라이선스를 보유한 글로벌 디지털자산 수탁사 헥스트러스트가 밸리데이터로 합류했다. 게임 개발과 콘텐츠 유통, 블록체인 보안에 이어 금융 인프라 기업까지 참여 범위를 넓히면서 주식회사원이 추진하는 글로벌 AI 게임 플랫폼의 사업 기반도 구체화되고 있다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 29 Dec 2026 00:50:49 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="AI">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:12</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
+              <span style="font-size:11px;color:#888;">⭐ 4</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBIbS1iR24zdmJIakU0UFg1SThNQnVQWGYwaV9HWWctZWhwVkdTNGJMdjRXM0ZJMm5aTG9HeHRoMEs5YWxaYWh4NWV4dGFEUUtCbXI0RmIwTVcxanE2NEhqMXd1dENkdTVOLUh0Z3B3?oc=5" target="_blank" style="color:inherit;text-decoration:none;">국내 최대 규모의 핀테크 축제 '코리아 핀테크 위크 2026' - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">&quot;140개 기업·기관, 115개 부스 참여, 역대 최대 규모로 진행!&quot; AI 발전과 디지털 전환 세미나 등 - 국내 대표 핀테크 기업들의 혁신적인 핀테크 서비스와 기술 체험</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Thu, 12 Nov 2026 08:00:00 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="AI">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:13</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
+              <span style="font-size:11px;color:#888;">⭐ 4</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9ubGM3MlY0RWpVRDQ3OUxNOFM1bTluNW5iNVo5cG52aXNLTG1yNk9xVW52NEJHYk5hbjRiY1kzNFdVY0FKNkh6NnNFX0MtSUd4aXBlVmtYSk05NlNiWGJjSjRwQllnZ3poRE5oaGU1akdUNUt0S200QjZB?oc=5" target="_blank" style="color:inherit;text-decoration:none;">애큐온저축은행, 자체 빅데이터 플랫폼 구축해 AI 활용 기반 확대 - 로이슈</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">제호:로이슈 | 정기간행물 등록번호:서울 아00830 | 창간연월일:2005년 11월 1일 법률고문: 법무법인 세담 (권준우 변호사) | 법률자문: 법무법인 성현 (최재웅 대표 변호사) Copyright ⓒ 2013 로이슈.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 29 Dec 2026 01:35:18 GMT</p>
           </div>
         </div>
       </div>
@@ -391,24 +391,6 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:14</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 4</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5DaHJRbklWZ2JFU0tLV1Q1a3J0V2hXTFg4MUFFbGM2SGhlY25TZnFxY1FaWDJEeWdwRk1CeUlRYzMzbTZQSkVIYnd1SlpIUmJ3NW5lMV9Vd2pBNnJyaW9reENxQWptR25HVkduWkZXYk5YTUxJci1R?oc=5" target="_blank" style="color:inherit;text-decoration:none;">중국 규제 당국, 엔비디아 칩 구매 공시 방식과 관련해 핀테크 기업 제재 예정 - TradingView</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">Disfrute de acceso ilimitado a los artículos de Reuters y al resto de fuentes de noticias disponibles en TradingView. Seguir leyendo</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 22 Dec 2026 01:43:12 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Fintech">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:15</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
@@ -426,7 +408,7 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:16</span>
+              <span style="font-size:11px;color:#888;">오전 9:15</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
               <span style="font-size:11px;color:#888;">⭐ 4</span>
             </div>
@@ -438,39 +420,57 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           </div>
         </div>
       </div>
-      <div class="news-row" data-tag="AI">
+      <div class="news-row" data-tag="Fintech">
         <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:16</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:11px;color:#888;">⭐ 4</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLZExIOEZMUVlRcjhIbm9VLWZKZ0JFbG9sRjR5MFYtdWdBWWlaSTJGbHpoTGZHQlduNjhtQUpxUks4MDhnaHBuRjF5WVRNMzNBeU8wXzdvVWU0R2FGSmxGZ0U5QjM?oc=5" target="_blank" style="color:inherit;text-decoration:none;">글로벌 핀테크 투자 동향과 2026년 하반기 전망 - kpmg.com</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">올해 상반기 글로벌 핀테크 투자 규모는 1,031억 달러를 기록하며 2025년 하반기 대비 큰 폭으로 증가했습니다. 거래 건수는 감소했지만 투자자들은 시장 선도 기업과 검증된 비즈니스 모델에 자금을 집중하며 소수 대형 거래 중심의 투자 기조를 이어갔습니다. 투자자들의 관심은 단순한 핀테크 서비스를 넘어 금융 인프라로 이동하고 있습니다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 11 Sep 2026 08:43:43 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="Fintech">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:17</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 4</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTE1vRWRjQ3E1blpQQnM0YUdLaVdBbVJ2QmJPWWRiV05wZElHTDE5aVI1RVBCOVNzdTlvVlRrU0RtZmFjcUlZeTVjZkV0Tnk5emo5TTQ0Vkc5NmVnR2xTTklGWDl4ZFhuX0loOGFkWTVtNXlrbWM?oc=5" target="_blank" style="color:inherit;text-decoration:none;">카드사, AI 결제 확산 '발등의 불'…핀테크선 역차별·보안 논란 - 마켓인</a>
+              <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtVjBmb0NwZmNNMEdSblVMd0tTYV9FWU9EUHQ2WENpcXdnaVRGcUFhSjlmdlQ2dXpWWVpFaUdlOUJyUlRnYjBtd05rSmY0MWZRemc1cG10cHdKOGZLdC1hRdIBeEFVX3lxTE13ajNYTkg2TU1iMVVJQVVNa1dkb2daRzJGWUxSSkVVVmNOa21COU9WQWg4bERTTHAxZUV6U2ZFakw1ZXhXNm1telBSNGNjLUdXRGhEbGkyM0JNUmlnNW5ITm5BOXk5T3RSM05fTGM0VERYYmxYdFJySg?oc=5" target="_blank" style="color:inherit;text-decoration:none;">제8회 '코리아 핀테크 위크' 성료…1.3만명 몰리며 역대 최대 규모 - 뉴시스</a>
             </p>
             <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(기사 요약 거부) 원문을 직접 확인해주세요.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 22 Dec 2026 09:31:17 GMT</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 03:00:00 GMT</p>
           </div>
         </div>
       </div>
-      <div class="news-row" data-tag="AI">
+      <div class="news-row" data-tag="Fintech">
         <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFD166;display:flex;align-items:center;justify-content:center;font-size:11px;color:#5C3A00;font-weight:500;flex-shrink:0;">AI</div>
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:18</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFF6D6;color:#5C3A00;">AI</span>
-              <span style="font-size:11px;color:#888;">⭐ 4</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hZFdFdks3WXY5dko3bHI0V043ZENsTGlDOWJEbVl3NmFjanotakNicEJMNFp1QS1WR1d4bHA1SW54WHZjRFVMRGhfOW81SmMtWVhyaUlzdkNFS0XSAWBBVV95cUxQTHFfdFJ2dnZWUE1GcVFiaWh0TC0xdEhLYUw5a2FmMWcxeDVUWjhnc0RJWm4yd3NlRF9Lb3ZVZllZWUpYOXRfUVpBYUFzS3JZQlRGZDl2V0dlcXEzR2VfX0U?oc=5" target="_blank" style="color:inherit;text-decoration:none;">서울시가 키운 핀테크 기업들, AI 시대 성장전략 자문 - 연합뉴스</a>
+              <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qQTRwODZabUsxSjZOa2lLLUpydlVWOXU0ZnprOXItY2hwNTJHYVNVUVhlMXM0V1JDRTJaOHFnb2xxaDRRbDJlbEdwNkRBbG5KNXNZaE14RWNvd1FKTllzdQ?oc=5" target="_blank" style="color:inherit;text-decoration:none;">올해 ‘핀테크 위크’ 1만3000명 방문…재방문 의사 92% - 메트로신문</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">서울시는 핀테크 기업의 성장 단계별 지원을 위해 여의도 서울핀테크랩과 마포 '제2서울핀테크랩'을 운영하며 창업 초기부터 기업 성장, 해외 진출까지 지원하고 있다. 시는 &quot;서울시의 지원을 받아 성장한 기업들이 창업부터 사업화, 해외 진출까지의 경험을 공유하고 후배 핀테크 기업의 성장을 위한 정책 자문에 참여한다는 점에서 의미가 있다&quot;고 설명했다. 참석 위원들은 기업 성장 과정에서 겪는 현장의 어려움과 산업 경쟁력 강화를 위한 다양한 의견을 제시했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 07 Dec 2026 08:00:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(기사 요약 거부) 원문을 직접 확인해주세요.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 02:30:00 GMT</p>
           </div>
         </div>
       </div>
@@ -481,6 +481,60 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
               <span style="font-size:11px;color:#888;">오전 9:19</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:11px;color:#888;">⭐ 2</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BdzY5Zk5qVVZ0Z2RxQjRYSVdHaDJHN0N4bUhoeS1McHFneGZWdEhWSGJiZ2lIdjlZMG5kOWt0Y2d4T1g1enVXcU9jZERJUVNrZFFvVGZTcFYzdFFhcGl3U3hB?oc=5" target="_blank" style="color:inherit;text-decoration:none;">역대 최대 규모 코리아핀테크위크…재방문 의사 '91%' - 뉴스1</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(기사 요약 거부) 원문을 직접 확인해주세요.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 03:00:48 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="Fintech">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:20</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:11px;color:#888;">⭐ 2</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1rQ2RSYks5S2l2VkpFWTl1TllYcjZWV1c0cW9zMzc4UDh2TmY3Y1JacEhQMWJ4VWVQb0o1ZHpBSDQzdDg5d1R6c2NiYWhoY1NoMUtFb1BFTk1IUlF1ME9lNVpHTW5nNExXTUE?oc=5" target="_blank" style="color:inherit;text-decoration:none;">역대 최대 ‘코리아 핀테크 위크 2026’ 관람객 1만 3000명 방문 - 천지일보</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(서울=연합뉴스) 25일 서울 서초구 aT센터에서 열린 '코리아 핀테크 위크 2026'에서 참가자들이 부스를 돌아보고 있다. [천지일보=김누리 기자] ‘코리아 핀테크 위크 2026’에 1만 3000명이 넘는 관람객이 방문했다. 28일 금융위원회에 따르면 지난달 25~27일 서울 양재 aT센터에서 열린 코리아 핀테크 위크 2026 관람객은 총 1만 3015명으로 집계됐다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 07:45:05 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="Fintech">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:21</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:11px;color:#888;">⭐ 2</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUUhaRlM5UDFKX0c4OGx3ZzNHOVItcVBHdW8zQlc4N2l4bzhJdEI2X2JFZ1k0LUI2d0JTS2JLc0pUSkJRV1N0WWo3bzJyNzRKbXZRZkdWaXkwNTd2MEgtSGh2NkwwaVVvRllfSkhoMzUwMklXQkRqVnoyUkoyT0RsajdSaFV0cVo2S3Zva3NnT0x2NzdyUjZMcU05MVY4Q1YxdE1MLUp0dS1lOTFCLUl4a2taTDVBUTNNWE9kV1lBX1VQQXBZcVowdDhocW01RlN6M2lfcjQyd00?oc=5" target="_blank" style="color:inherit;text-decoration:none;">2026 코리아 핀테크 위크 1만3000명 방문…아이디어 공모전 역대 최다 - 데일리안</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">ⓒ한국핀테크지원센터 유튜브 올해 코리아 핀테크 위크에 1만3000명이 넘는 관람객이 방문했다. 올해 박람회에는 국내외 134개 기업·기관이 참여해 114개 전시부스를 운영했다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 03:01:00 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="Fintech">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:22</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
@@ -498,25 +552,7 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:20</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 2</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0YyX2VZb2VidWk2bzRULW1yV2ZmOUVaRFVmNllGdFJscUh6UUo4V052Yl9qNUpsc2VQVWRuWm8yT0ZjYmwwX3hzNUV3Qm9hUDBXVXZ2c0N1cXdTdFZPNUE3WEFlYzlUb2ZGYmRlMUpPbWNjdk9BaEVKZFY3TUR2ZVJRUy1rdHcwUF9JQ3d3?oc=5" target="_blank" style="color:inherit;text-decoration:none;">서울캠, 핀테크 등 3개 전공 ‘데이터과학전공’으로 통합 - 조선일보</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(기사 요약 거부) 원문을 직접 확인해주세요.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 27 Dec 2026 15:30:00 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Fintech">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:21</span>
+              <span style="font-size:11px;color:#888;">오전 9:23</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
@@ -525,42 +561,6 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
             </p>
             <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(기사 요약 거부) 원문을 직접 확인해주세요.</p>
             <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 21 Dec 2026 08:18:00 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Digital">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#C68642;display:flex;align-items:center;justify-content:center;font-size:11px;color:#ffffff;font-weight:500;flex-shrink:0;">DIG</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:22</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#F5E6D0;color:#6B3E10;">Digital</span>
-              <span style="font-size:11px;color:#888;">⭐ 2</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBSMXJKcGkxeE1VOWRCT0RLdWZQWWJBdnZFUEo2dUtJeTdwQ0RteGQ5ZFZPSWxkdWpRM2FxQmtXLXJFZmN6cFFZR0x0dlkySWxTRm8yN1ZlemFmaW1Zb3NOTTViZFJ6Vko3ZW10QWhGRWNubTA?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[이슈] 보안 강화하려다…토스가 고용한 '문지기', 열쇠 도둑맞았다 - 오늘경제</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">기사의 본문 내용은 이 글자크기로 변경됩니다. 보안을 강화하기 위해 도입한 솔루션이 오히려 개인정보 유출의 통로가 됐다. 모바일 금융 플랫폼 토스는 외부 보안업체의 해킹 여파로 계열사 및 제휴업체 임직원 4500여 명의 개인정보를 유출당했다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 00:50:46 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Fintech">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:23</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 2</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSzVzOGVHX2plbzQwekp3d3l4NmlIUktmWWd6N1gyaUVRUXQ1ZTdyM2VFSkt6NHhVc01rMnZOY0NtT1BFUEdqWTNZbF9mbnRrUWRFbXhreXFhbjJWOExJTlRrMi1RMUMzbFVnUGhyOFJRbDlNRkHSAWZBVV95cUxPZG9BSHpfMkNEUXBBN2czWW9HQWtrb2VLNFBBTzRNVnRFbWk4RVA3eEpDdS02UUJOcHR6WkJCdWx4eFZwckN3OG9aYlk3bk5PRGJDbnkxcEhybjhFdHVZcE00VXZOaEE?oc=5" target="_blank" style="color:inherit;text-decoration:none;">한국핀테크지원센터, ‘제13회 금융회사-핀테크 기업 상호만남’ 행사 열어 - 동아일보</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(기사 요약 거부) 원문을 직접 확인해주세요.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 08 Dec 2026 08:00:00 GMT</p>
           </div>
         </div>
       </div>
@@ -575,10 +575,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tNnp4WTlmQ0hQVURBbFZTNjhxbkN5ZWtRTHZBQXhVZE1TNXJqSndueFRhUloxVU1KZ0R1NFJZZjJjdlQ2aFNwaERqYUtoUmRGS2hrVEtIUTFCbTTSAWBBVV95cUxNY3RDNHhuaVZZSDNQRnFwYTVaT2tBcEo2R0xaeVF1Ty1nZUdicVlzdHd1VWM5QUpLSm4yNUlZMHFMc0NnekQyampVN213S3NmM2E1dUFDa3ozTU1nazJZSkI?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[부산소식] 부산국제금융센터 핀테크허브 성과보고회 - 연합뉴스</a>
+              <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWMUJ2ajM5czBqTWpGVUY1Z1htbFFVUl9qNFRuekQ3UFZ5MjdoTWZ6YmllV2NLaFd2TUdQVW1XVnNGcXpjVWMtTFJYNmZwdFJUMU5BbFVKYmxkWE82a1FRdmF3?oc=5" target="_blank" style="color:inherit;text-decoration:none;">코리아 핀테크 위크, 역대 최대 규모에 1만3천명 방문...재방문 의향 91% - CWN</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">김선호기자 구독 구독중 이전 다음 재판매 및 DB 금지] (부산=연합뉴스) ▲ 부산국제금융센터 핀테크허브 성과보고회 = 부산시는 11일 오후 부산국제금융센터(BIFC) 내 핀테크 허브에서 2026년 부산 핀테크허브 성과보고회를 개최한다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 11 Dec 2026 08:00:00 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">기사의 본문 내용은 이 글자크기로 변경됩니다. 코리아 핀테크 위크, 역대 최대 규모에 1만3천명 방문...재방문 의향 91% / 사진=연합뉴스 역대 최대 규모로 개최된 ‘코리아 핀테크 위크 2026’에 1만3천명이 넘는 관람객이 다녀간 것으로 집계됐다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 03:24:26 GMT</p>
           </div>
         </div>
       </div>
@@ -593,46 +593,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 2</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zLWNNWkk0Z1VSMm5hRC1XZGtNZ1pGeTM0c2l3Rk5RTEk3c2lqeDR6T2poUzlMZEtvb1VsUTE5enRpSXlMRWxlZ0FxSkpudw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">토스, 특성화고에 '핀테크 직무교육' - 전자신문</a>
+              <a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9qSzVzOGVHX2plbzQwekp3d3l4NmlIUktmWWd6N1gyaUVRUXQ1ZTdyM2VFSkt6NHhVc01rMnZOY0NtT1BFUEdqWTNZbF9mbnRrUWRFbXhreXFhbjJWOExJTlRrMi1RMUMzbFVnUGhyOFJRbDlNRkHSAWZBVV95cUxPZG9BSHpfMkNEUXBBN2czWW9HQWtrb2VLNFBBTzRNVnRFbWk4RVA3eEpDdS02UUJOcHR6WkJCdWx4eFZwckN3OG9aYlk3bk5PRGJDbnkxcEhybjhFdHVZcE00VXZOaEE?oc=5" target="_blank" style="color:inherit;text-decoration:none;">한국핀테크지원센터, ‘제13회 금융회사-핀테크 기업 상호만남’ 행사 열어 - 동아일보</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">토스가 특성화고등학교 학생을 대상으로 핀테크 산업과 주요 직무를 소개하는 진로 탐색 프로그램을 마련했다. 토스는 지난 17일 서울 신논현 오피스에서 대경생활과학고등학교 1·2학년 학생 40명을 초청해 '토스와 함께하는 퍼스트 커리어 데이'를 열었다. 대경생활과학고는 전국 최초로 핀테크경영과를 개설한 특성화고다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 18 Dec 2026 08:00:00 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Fintech">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:26</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 2</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMicEFVX3lxTE5NRDdxV0dCMEdMSFBneF9ZVTdnSks5Vk1yUHBDaEhxU1dHMzBuaXktSEhOTTA0V2NLNUhyNXZ3czZ1bmxhWXM1bDg2VU42SGVyOFpfNUpaakxRWG1zTUxlVVp4SWNfS0xmRFp4TGpNZjLSAXRBVV95cUxPMUxqMDFFd1p6amN3WUNxRGVlMGFURTZyXzlORGJXNENaZWtiVC1laTZuQUVyRTZQSGN2WE9CVGxOVkVzRmk2WXUyd292NnBEWUozSjBsUjFlNGQ1WlZlMnJnS3lSeFZ4TVFYZnVJUzVxM0FsUw?oc=5" target="_blank" style="color:inherit;text-decoration:none;">코인베이스 ,해킹 피해…1158억원 유출 의혹 - IT조선</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">미국 최대 가상자산 거래소 코인베이스가 플랫폼 결함을 악용한 공격으로 회사 자금 일부를 탈취당했다. / 코인베이스 26일(현지시각) 로이터통신 등 주요 외신에 따르면 제프 룽호퍼 코인베이스 최고보안책임자(CSO)는 전날 엑스(X·옛 트위터)를 통해 플랫폼 결함으로 회사 자금 일부가 탈취됐다고 밝혔다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 27 Dec 2026 00:53:33 GMT</p>
-          </div>
-        </div>
-      </div>
-      <div class="news-row" data-tag="Fintech">
-        <div style="display:flex;gap:10px;">
-          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
-          <div style="min-width:0;">
-            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
-              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:27</span>
-              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
-              <span style="font-size:11px;color:#888;">⭐ 2</span>
-            </div>
-            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNLVkwcmFwNkw3WlJ2emdOeVVpM3VEUHFKUzd1N2ppcXJuLXhKSFBRQjMtWHRsOTAyOHRFejZGQmo3Z2MyTlJmbDB2NTBDZm13dDUxS1haLUZUSnZVa19KOHdNV2oyTTV3NXhFbHlSZl9YWkxXUmNYOGpzaVNac3F4QkktUU90NEZGNlc3eHZ4UlJseHY3Y18xWHVmRGJJcUxJLTRiRmlMNnJqV1hmRDNCZ2RScUlZRG8?oc=5" target="_blank" style="color:inherit;text-decoration:none;">IBM과 TechPassport가 금융 기관과 핀테크 기업 간의 혁신 촉진을 지원하는 방법 - IBM</a>
-            </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">대형 금융 기관이 새로운 파트너를 찾을 때, &quot;어디서부터 시작해야 하는가? &quot;, &quot;이들과 협력하면서 보안 및 규정 준수 조치를 어떻게 보장해야 하는가? TechPassport 와 IBM은 은행이 핀테크 기업과 협력하여 이러한 결정을 내릴 수 있도록 지원하기 위해 협력하고 있습니다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Fri, 04 Dec 2026 08:58:57 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">(기사 요약 거부) 원문을 직접 확인해주세요.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 08 Dec 2026 08:00:00 GMT</p>
           </div>
         </div>
       </div>
@@ -642,15 +606,51 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
           <div style="min-width:0;">
             <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
               <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
-              <span style="font-size:11px;color:#888;">오전 9:28</span>
+              <span style="font-size:11px;color:#888;">오전 9:26</span>
               <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#F5E6D0;color:#6B3E10;">Digital</span>
               <span style="font-size:11px;color:#888;">⭐ 0</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE0xcFMxS3pnTXZKUGZ6aUF5UXB1UDVPdnFYc2VkdmZwSHN6em9vVUxWQzBzRHFUZExQMTRNSkN6eHFCaGhjemxfM0JJV1NzQ2E2NURJNGU5Y3l0X2hVUjVyNDRzZVpFVmRzMG0w?oc=5" target="_blank" style="color:inherit;text-decoration:none;">[미리 보는 2027]원화 스테이블코인, 내년에도 '발행'은 없다 - 비즈워치</a>
+              <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Qbk9JQXduMThZZFhrVGU3WWgxbVJyd095Y1U0SWk3dklxbzJnalQ2Z0VRUTBhLTI3V2MwcEZnUHVIY3ZhYmtrTUcwZi1FalIyclN5OG9HVDZKbkdJenRuSUkwMzFBWjBC?oc=5" target="_blank" style="color:inherit;text-decoration:none;">우리은행 “수출입 금융거래 정보, 기업인터넷뱅킹에서 한눈에 쏙” - 테크월드</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">멈췄다 다시 시작…시행령만 기다리는 법 시행 시기를 당기는 것도 쉽지 않다. 다만 은행법상 은행은 다른 회사 지분을 15%까지만 가질 수 있어, 과반을 채우려면 은행이 최소 4곳 필요하다.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Sun, 27 Dec 2026 23:00:02 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">[테크월드=이광재 기자] 우리은행이 수출입 기업의 사후관리 편의성과 업무 효율성을 높이기 위해 기업인터넷뱅킹에 ‘수출입 통합관리 서비스’를 구축하고 본격 시행에 들어갔다고 밝혔다. 이 서비스는 기업인터넷뱅킹에 15개 메뉴로 분산돼 있던 수출입 금융거래 정보를 하나의 통합 대시보드 화면에서 한눈에 조회할 수 있도록 구현했다. 이에 기업 고객은 365일 24시간 언제든 접속해 최대 3개월간의 거래 흐름을 손쉽게 파악할 수 있다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 29 Dec 2026 02:40:00 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="Digital">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#C68642;display:flex;align-items:center;justify-content:center;font-size:11px;color:#ffffff;font-weight:500;flex-shrink:0;">DIG</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:27</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#F5E6D0;color:#6B3E10;">Digital</span>
+              <span style="font-size:11px;color:#888;">⭐ 0</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UalktQ3JKd3drMDdFMHp0eDVYUHNjQmZkdnVRX2NCTHQyUXd3cmVCaUdtQ3E1MzFCdUpCdDNFdHA1UmVoSXczV2pWdUE5R0MwYWdrRFdUWGtuek9SX0FLX1pZY19ZXzg00gFsQVVfeXFMTWhJSkE1R0VyWGt1TVhyd25JQ1M1VGVuUmV6WXFKTFB6ZDlwemNueEJTbDd5bzZuLVFBSWN0NnVXVUxWaDZuVERWbHEzdWRpRWk1NXR6NXdSUV9iYnd5Yzh0bTBVQW12OG5Ed2NW?oc=5" target="_blank" style="color:inherit;text-decoration:none;">한화생명 '배당 재개' 전망 엇갈려… 번 돈보다 쌓을 돈 많았다 - 블로터</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">9월 말 기준으로 새 방식을 적용하면 보험업계 전체 준비금은 67조6000억원에서 28조8000억원으로 줄어든다. 변액보험 제외로 한화생명의 배당 재개 기대가 커졌다. 올해 배당을 재개하더라도 이를 지속할 수 있을지는 별개의 문제다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 29 Dec 2026 03:00:54 GMT</p>
+          </div>
+        </div>
+      </div>
+      <div class="news-row" data-tag="Fintech">
+        <div style="display:flex;gap:10px;">
+          <div style="width:28px;height:28px;border-radius:5px;background:#FFBFA0;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6B2200;font-weight:500;flex-shrink:0;">FIN</div>
+          <div style="min-width:0;">
+            <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:13px;font-weight:500;color:#1a1a1a;">뉴스봇</span>
+              <span style="font-size:11px;color:#888;">오전 9:28</span>
+              <span style="font-size:10px;padding:1px 7px;border-radius:3px;font-weight:500;background:#FFECE4;color:#6B2200;">Fintech</span>
+              <span style="font-size:11px;color:#888;">⭐ 0</span>
+            </div>
+            <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
+              <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VLXVMek1mQ3pyenB1ZFF5MzhiX0FuUlZOcU5FN2JXXzNRTEU1emQzNkFMdlpqaU80eFZOdGFqbXd0Ti1nOUl1OEtud3M3aGJoS01ld1VaVU90OV9uV1lCSDc1MlZtdFFx?oc=5" target="_blank" style="color:inherit;text-decoration:none;">IBK기업은행-한화솔루션, ‘IBK그린e안심결제시스템’ 업무 협력 - 테크월드</a>
+            </p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">[테크월드=이광재 기자] IBK기업은행이 29일 한화솔루션과 ‘IBK그린e안심결제시스템’ 도입 및 이용활성화를 위한 업무협약을 체결했다고 밝혔다. IBK그린e안심결제시스템은 기업은행이 올 하반기 구축한 재생에너지 전력대금 정산 전용 금융시스템이다. 한국전력거래소가 주관하는 전력중개시장에서 태양광, 풍력 등 재생에너지 발전사업자에게 지급할 전력대금을 신탁을 통해 안전하게 관리하고 정산일에 자동으로 지급하는 방식이다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Tue, 29 Dec 2026 03:50:00 GMT</p>
           </div>
         </div>
       </div>
@@ -665,10 +665,10 @@ body { font-family: Arial, sans-serif; display: flex; height: 100vh; overflow: h
               <span style="font-size:11px;color:#888;">⭐ 0</span>
             </div>
             <p style="font-size:13px;font-weight:500;margin:3px 0 2px;color:#1a1a1a;line-height:1.4;">
-              <a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE9XdldGVnR1WmdtMFBTNEhLQnZfZHJVNWlzRWsyMDhVNmJlV0hXSUtaWm55Sjk5el9IVmtQai1PNjBXS3FGY1FLMVB6V3pQMnM1LWlkVmdEUjlJSm0xbFRsSTJXcl9XMko1czdhdlZHam1MaVg4eUpnRmh3?oc=5" target="_blank" style="color:inherit;text-decoration:none;">바이낸스, SAFU 운영 체계 공개…2026년 보상 집행액 5억8000만달러 - 로이슈</a>
+              <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxMVRNTHk0SHQ4S3AzT3ViZlBVa1ptd2tTazRsbVlaZENzWFpHcEs3QmE5dkVkb0ZmSzFOYWhKRUpJUllXVEp5bGhQVElkMmctX0tZUGlBeG5CYkY1MkpKRnJ6U2V6QlBq0gFsQVVfeXFMTTVvU0ZwMWJmdUltWGFCRDZta0psLS1lUWEwWGRWWS1IREJHUVJPQkRNeFR5MFR3c2ZMWmFVZFRvOW9UMFFmSWRkQUF1M0cwaUFyUWlNU0tZZXFUM1pwRFUweDFoVFpnY21yS3NX?oc=5" target="_blank" style="color:inherit;text-decoration:none;">빈대인의 BNK금융, 산업금융 전진 배치…'은행·비은행' 결집 - 블로터</a>
             </p>
-            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">제호:로이슈 | 정기간행물 등록번호:서울 아00830 | 창간연월일:2005년 11월 1일 법률고문: 법무법인 세담 (권준우 변호사) | 법률자문: 법무법인 성현 (최재웅 대표 변호사) Copyright ⓒ 2013 로이슈.</p>
-            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 01:10:02 GMT</p>
+            <p style="font-size:12px;color:#666;margin:0 0 4px;line-height:1.5;">부산은행과 경남은행에 각각 산업금융 전담 부서를 신설하고 지주에는 자본시장 기능을 포함한 산업금융기획부를 편성했다. 부산은행은 3218억원, 경남은행은 2355억원으로 각각 23.5%, 5.6% 감소했다. BNK금융이 산업금융 조직을 확대하면서 부산은행과 경남은행에 여신제도부를 각각 신설한 것도 이러한 성장 전략과 위험 관리 사이의 균형을 맞추려는 조치로 해석된다.</p>
+            <p style="font-size:11px;color:#aaa;margin:0;">Google · Mon, 28 Dec 2026 06:00:37 GMT</p>
           </div>
         </div>
       </div>
